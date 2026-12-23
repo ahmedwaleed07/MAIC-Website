@@ -29,6 +29,25 @@ function courseDuration(c){
  return tx(c.duration||'')||t('toConfirm');
 }
 const coursesWithPhotos = new Set([
+  "real-estate-agent",
+  "it-support",
+  "construction-management",
+  "cybersecurity",
+  "business-foundations",
+  "marketing-specialist",
+  "full-stack-development",
+  "ai-product-management",
+  "data-science",
+  "digital-content-creation",
+  "business-analysis",
+  "music-production",
+  "generative-ai-engineering",
+  "data-analysis",
+  "introduction-psychology",
+  "ai-agents-development",
+  "excel-skills",
+  "azure-ai-healthcare",
+  "python-development",
   "project-management",
   "business-finance-accounting",
   "operations-strategy",
@@ -118,7 +137,7 @@ function renderDeliveryModel(c){
  return '<section class="maic-detail-section maic-delivery-model"><h2>'+escapeHTML(arabic?'نظام الدراسة وإكمال الدورة':'Course Delivery & Completion')+'</h2>'+formats+'<p>'+escapeHTML(arabic?'لا تصدر شهادة الإكمال أو المشاركة إلا بعد استيفاء شروط الدورة والتحقق الإداري من الإنجاز':'A Completion or Participation certificate is issued only after meeting the course requirements and MAIC verifies the result.')+'</p><p class="maic-course-links"><a href="./learner/certificates.html">'+escapeHTML(arabic?'شهاداتي':'My Certificates')+'</a> · <a href="./graduates/">'+escapeHTML(arabic?'سجل الخريجين':'Graduate Register')+'</a></p></section>';
 }
 
-function renderCourse(){const c=courseList().find(c=>c.id===state.page.slice(7));if(!c)return renderNotFound();const facts=[['format',c.mode.map(m=>t(m)).join(' · ')],['level',t(c.level||'all')],['courseLanguage',t(c.courseLanguage||'bilingual')],[c.durationProposed?'proposedDuration':'duration',courseDuration(c)],['instructor',c.instructor||''],['fees',c.feeAmount?new Intl.NumberFormat(state.lang,{style:'currency',currency:c.feeCurrency||'USD'}).format(Number(c.feeAmount)):t('toConfirm')]];const section=(key)=>{const list=field(c,key).split('\n').filter(Boolean);return list.length?`<section class="maic-detail-section"><h2>${escapeHTML(t(key))}</h2><ul>${list.map(x=>`<li>${escapeHTML(x)}</li>`).join('')}</ul></section>`:''};return pageShell(courseName(c),field(c,'description'),`<div class="detail-back">${action('courses','backCourses')}</div><div class="content-panel"><div class="maic-detail-facts">${facts.filter(x=>x[1]).map(([k,v])=>`<div class="maic-detail-fact"><span>${escapeHTML(t(k))}</span><strong>${escapeHTML(v)}</strong></div>`).join('')}</div>${section('objectives')}${section('syllabus')}${section('requirements')}${renderDeliveryModel(c)}<section class="maic-detail-section"><h2>${escapeHTML(t('learnerMaterials'))}</h2><p>${escapeHTML(t('learnerMaterialsInfo'))}</p><a class="btn btn-gold" href="./learner/?course=${encodeURIComponent(c.id)}">${escapeHTML(t('learnerPortal'))}${icon('chevron')}</a></section><div class="course-inquiry"><p>${escapeHTML(t('courseStatus'))}</p><a class="btn btn-gold" href="mailto:${CONTACT}?subject=${encodeURIComponent('MAIC — '+c.en)}">${escapeHTML(t('inquire'))}${icon('mail')}</a></div></div>`)}
+function renderCourse(){const c=courseList().find(c=>c.id===state.page.slice(7));if(!c)return renderNotFound();const facts=[['format',c.mode.map(m=>t(m)).join(' · ')],['level',t(c.level||'all')],['courseLanguage',t(c.courseLanguage||'bilingual')],[c.durationProposed?'proposedDuration':'duration',courseDuration(c)],['instructor',c.instructor||''],['fees',c.feeAmount?new Intl.NumberFormat(state.lang,{style:'currency',currency:c.feeCurrency||'USD'}).format(Number(c.feeAmount)):t('toConfirm')]];const section=(key)=>{const list=field(c,key).split('\n').filter(Boolean);return list.length?`<section class="maic-detail-section"><h2>${escapeHTML(t(key))}</h2><ul>${list.map(x=>`<li>${escapeHTML(x)}</li>`).join('')}</ul></section>`:''};return pageShell(courseName(c),field(c,'description'),`<div class="detail-back">${action('courses','backCourses')}</div><div class="content-panel"><div class="maic-detail-facts">${facts.filter(x=>x[1]).map(([k,v])=>`<div class="maic-detail-fact"><span>${escapeHTML(t(k))}</span><strong>${escapeHTML(v)}</strong></div>`).join('')}</div>${section('objectives')}${section('syllabus')}${section('requirements')}${renderDeliveryModel(c)}${c.status==="preparing" ? `<p class="maic-course-badge">${escapeHTML(t("preparing"))}</p>` : `<section class="maic-detail-section"><h2>${escapeHTML(t('learnerMaterials'))}</h2><p>${escapeHTML(t('learnerMaterialsInfo'))}</p><a class="btn btn-gold" href="./learner/?course=${encodeURIComponent(c.id)}">${escapeHTML(t('learnerPortal'))}${icon('chevron')}</a></section>`}<div class="course-inquiry"><p>${escapeHTML(t('courseStatus'))}</p><a class="btn btn-gold" href="mailto:${CONTACT}?subject=${encodeURIComponent('MAIC — '+c.en)}">${escapeHTML(t('inquire'))}${icon('mail')}</a></div></div>`)}
 
 function renderAcademicAdvisor(){
  const copy=window.maicAdvisorCopy?.(state.lang)||window.MAIC_ACADEMIC_ADVISOR_COPY?.['en-US'];

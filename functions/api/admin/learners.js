@@ -18,6 +18,7 @@ export async function onRequestPost({request,env}){
    const prior=await env.MAIC_DB.prepare('SELECT * FROM learning_enrollments WHERE student_id=? AND course_id=?').bind(d.studentId,d.courseId).first();if(!prior)return json({error:'enrollment'},404);
    await env.MAIC_DB.batch([env.MAIC_DB.prepare("UPDATE learning_enrollments SET status='revoked',updated_at=? WHERE student_id=? AND course_id=?").bind(now,d.studentId,d.courseId),env.MAIC_DB.prepare('INSERT INTO learning_audit VALUES(?,?,?,?,?,?,?)').bind(crypto.randomUUID(),d.studentId,d.courseId,'revoke',prior.agent_id,prior.confirmation_ref,now)]);
   }else{
+   if(course.status!=='published')return json({error:'course_in_preparation'},409);
    const agent=doc.agents.find(a=>a.active&&a.country===student.country)||doc.agents.find(a=>a.active&&a.id==='unity-bridge');
    if(!course.mode.includes(d.deliveryMode||'self-paced'))return json({error:'delivery_mode_unavailable'},400);
    if(d.agentConfirmed!==true||d.identityVerified!==true||!agent||d.agentId!==agent.id||typeof d.confirmationRef!=='string'||d.confirmationRef.trim().length<3||d.confirmationRef.length>200)return json({error:'agent_confirmation'},400);
