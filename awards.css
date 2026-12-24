@@ -1,0 +1,51 @@
+/* Scoped styles for MAIC Global Excellence Awards. */
+.maic-awards{--aw-navy:#0a172e;--aw-gold:#c39a54;--aw-cream:#f7f4ed;--aw-ink:#172238;--aw-muted:#526071;background:var(--aw-cream);color:var(--aw-ink);font-size:16px;line-height:1.6;text-align:start}
+.maic-awards .maic-awards-wrap{max-width:1216px;margin:0 auto;padding-inline:clamp(20px,4.6vw,60px)}
+.maic-awards-statusbar{background:#e5d3ac;color:#32291d;text-align:center;padding:8px 18px;font-size:14px;font-weight:700;letter-spacing:.06em}
+.maic-awards-hero{background:radial-gradient(ellipse at 78% 33%,#30425a 0,#172a43 28%,#081428 73%);color:#fff;padding:80px 0 88px;position:relative;overflow:hidden}
+.maic-awards-herogrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:36px}
+.maic-awards-eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#dcc195;font-weight:700}
+.maic-awards-hero h1{font:normal clamp(38px,6.1vw,80px)/1.1 Georgia,'Times New Roman',serif;letter-spacing:-.03em;margin:18px 0 24px;color:#dfc08a;overflow-wrap:break-word}
+.maic-awards-lead{font-size:19px;max-width:580px;color:#e1e5eb}
+.maic-awards-heroart{display:grid;place-items:center;min-height:330px;position:relative}
+.maic-awards-heroart:before{content:'';width:min(340px,88%);aspect-ratio:1;border:1px solid #e3c28750;border-radius:50%;position:absolute;box-shadow:0 0 80px #d5b36e15,inset 0 0 60px #d5b36e12}
+.maic-awards-heroart img{width:75%;height:auto;max-width:310px;object-fit:contain;filter:drop-shadow(0 18px 24px #0007);z-index:1}
+.maic-awards-cta{background:#d2ae72;color:#121b2b;border:1px solid #d7b37d;font-weight:700;padding:14px 24px;border-radius:5px;margin-top:16px;min-height:48px}
+.maic-awards-cta:hover{background:#f0d9b0}
+.maic-awards-coming{color:#d4d9e1;font-size:15px;margin:12px 0}
+.maic-awards-section{padding:58px 0}
+.maic-awards-section h2{font:normal clamp(29px,4vw,44px)/1.15 Georgia,'Times New Roman',serif;color:inherit;margin:0 0 18px}
+.maic-awards-section p{color:var(--aw-muted);max-width:850px;line-height:1.75}
+.maic-awards-grid,.maic-awards-stepgrid{display:grid;gap:18px;margin-top:28px}
+.maic-awards-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.maic-awards-card{min-width:0;background:#fff;border:1px solid #e6e1d7;border-radius:7px;padding:26px;box-shadow:0 8px 28px #14203908}
+.maic-awards-num{font:30px Georgia,serif;color:#98713a}
+.maic-awards-card h3{margin:12px 0 8px;font-size:20px;line-height:1.35;color:var(--aw-ink)}
+.maic-awards-card p{margin:0;font-size:16px}
+.maic-awards-dark{background:#13243b;color:white}
+.maic-awards-dark p{color:#d5dce5}
+.maic-awards-stepgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.maic-awards-step{padding:20px;border:1px solid #ffffff25;border-radius:6px}
+.maic-awards-step h3{color:#e6c78c;font-size:19px;margin:0 0 8px}
+.maic-awards-step p{margin:0}
+.maic-awards-criteria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 30px;max-width:840px;padding-inline-start:22px}
+.maic-awards-criteria li::marker{color:#966d35}
+.maic-awards-panel-section{background:#f1ede3}
+.maic-awards-formbox{min-width:0;background:#fff;border:1px solid #e0d8c7;border-radius:9px;padding:30px;margin:26px 0 0;opacity:1}
+.maic-awards-formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.maic-awards-field{display:flex;flex-direction:column;gap:6px;font-weight:700;min-width:0}
+.maic-awards-field input,.maic-awards-field textarea{background:#f9f9f6;border:1px solid #d1d5db;border-radius:5px;padding:11px;font:inherit;color:var(--aw-ink);width:100%;max-width:100%;opacity:1;resize:none}
+.maic-awards-full{grid-column:1/-1}
+.maic-awards-disabled{padding:13px 20px;color:#fff;background:#686f7c;border:0;border-radius:4px;font:700 16px Arial;cursor:not-allowed;opacity:1}
+.maic-awards-notice{background:#f0e9da;color:#3f3524;padding:16px;border-radius:7px;border:1px solid #dfd3bb}
+.maic-awards-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.maic-awards-faq{display:grid;gap:10px;max-width:900px}
+.maic-awards-faq details{background:#fff;border:1px solid #e0d8c7;border-radius:6px;padding:14px 18px}
+.maic-awards-faq summary{cursor:pointer;font-weight:700;color:var(--aw-ink)}
+.maic-awards-faq p{margin-bottom:4px}
+.maic-awards-section .maic-awards-privacy-title{margin-top:40px}
+.maic-awards[dir=rtl] .maic-awards-hero h1,.maic-awards[dir=rtl] .maic-awards-section h2{font-family:'Noto Naskh Arabic',Tahoma,Arial,sans-serif;letter-spacing:0;line-height:1.35}
+.maic-awards[dir=rtl] .maic-awards-eyebrow,.maic-awards[dir=rtl] .maic-awards-statusbar{letter-spacing:0}
+.maic-awards button:focus-visible,.maic-awards summary:focus-visible,.maic-awards-section:focus-visible{outline:2px solid #976b30;outline-offset:3px}
+@media(max-width:800px){.maic-awards-hero{padding:44px 0 56px}.maic-awards-herogrid{grid-template-columns:1fr;gap:10px}.maic-awards-heroart{min-height:220px;order:-1}.maic-awards-heroart img{height:180px;width:auto;max-width:80%}.maic-awards-heroart:before{width:230px}.maic-awards-grid,.maic-awards-stepgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.maic-awards-formgrid{grid-template-columns:1fr}.maic-awards-section{padding:42px 0}}
+@media(max-width:460px){.maic-awards-grid,.maic-awards-stepgrid,.maic-awards-criteria{grid-template-columns:1fr}.maic-awards-hero h1{font-size:clamp(34px,10vw,42px)}.maic-awards-formbox{padding:18px}.maic-awards-card{padding:22px}.maic-awards-lead{font-size:17px}}
