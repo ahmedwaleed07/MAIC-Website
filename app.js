@@ -29,6 +29,12 @@ function courseDuration(c){
  return tx(c.duration||'')||t('toConfirm');
 }
 const coursesWithPhotos = new Set([
+  "public-law",
+  "political-science",
+  "alternative-medicine",
+  "dermatology-skin-health",
+  "cosmetic-makeup",
+  "cinematic-makeup",
   "real-estate-agent",
   "it-support",
   "construction-management",
