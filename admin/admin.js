@@ -38,7 +38,7 @@ if(!unique(v.courses)||!unique(v.agents)||!unique(v.nav))throw Error('يوجد �
 for(const c of v.courses){
  if(!c.id||!c.en||!c.ar||!['preparing','published','archived'].includes(c.status)||!Array.isArray(c.mode)||!c.mode.some(x=>['self-paced','group','one-on-one'].includes(x)))throw Error('بيانات دورة ناقصة.');
  if(c.level&&!['all','beginner','intermediate','advanced'].includes(c.level))throw Error('مستوى الدورة غير صحيح.');
- if(c.courseLanguage&&!['ar','en','bilingual','other'].includes(c.courseLanguage))throw Error('لغة الدورة غير صحيحة.');
+ if(c.courseLanguage&&!['ar','en','bilingual','other','en-ar-tr-ru-es'].includes(c.courseLanguage))throw Error('لغة الدورة غير صحيحة.');
  if(c.feeCurrency&&!['USD','IQD','EUR','GBP','CAD','AED','SAR'].includes(c.feeCurrency))throw Error('عملة الدورة غير صحيحة.');
  if(c.feeAmount&&!/^(?:0|[1-9][0-9]{0,7})(?:\.[0-9]{1,2})?$/.test(String(c.feeAmount)))throw Error('رسوم الدورة يجب أن تكون مبلغاً صحيحاً أو تترك فارغة.');
  if(!/^[a-z0-9-]{2,80}$/.test(c.id))throw Error('معرّف دورة غير صالح.');
@@ -121,7 +121,7 @@ if(kind==='course'){
  '<div class="course-mode-grid">'+MAIC_COURSE_MODES.map((m,i)=>'<label class="course-mode-option"><input type="checkbox" name="mode" value="'+E(m.id)+'" '+(c.mode.includes(m.id)?'checked':'')+' /><span class="course-mode-copy"><strong>'+E(m.ar)+'</strong><small>'+E(m.en)+'</small><em>'+E(['دروس مسجلة ومواد واختبارات داخل الموقع','دروس مباشرة مع محاضر ومجموعة من المتعلّمين في موعد محدد','جلسات فردية مع مدرّب ومتعلّم واحد'][i])+'</em></span></label>').join('')+'</div></section>'+
  '<section class="editor-section"><h3>٣. معلومات الدراسة</h3><div class="edit-grid">'+
  select('مستوى الدورة','level',c.level||'all',[['all','جميع المستويات'],['beginner','مبتدئ'],['intermediate','متوسط'],['advanced','متقدم']])+
- select('لغة تقديم الدورة','courseLanguage',c.courseLanguage||'ar',[['ar','العربية'],['en','الإنكليزية'],['bilingual','العربية والإنكليزية'],['other','لغة أخرى']])+
+ select('لغة تقديم الدورة','courseLanguage',c.courseLanguage||'ar',[['ar','العربية'],['en','الإنكليزية'],['bilingual','العربية والإنكليزية'],['other','لغة أخرى'],['en-ar-tr-ru-es','الإنكليزية والعربية والتركية والروسية والإسبانية']])+
  field('مدة الدورة (مثلاً: 6 أسابيع)','duration',c.duration)+
  field('المدة بالساعات — اختياري','durationHours',c.durationHours??'','number')+select('اعتماد المدة','durationProposed',c.durationProposed?'yes':'no',[['yes','مدة مقترحة'],['no','مدة معتمدة']])+select('الصورة المعتمدة','imageSlot',c.imageSlot||'',[['','دون صورة'],['management','مهارات الإدارة الأساسية'],['marketing','التسويق والاتصالات'],['hr','الموارد البشرية']])+
  field('اسم المحاضر / المدرب','instructor',c.instructor)+

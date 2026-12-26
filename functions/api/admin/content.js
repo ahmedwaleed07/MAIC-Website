@@ -36,6 +36,8 @@ export async function onRequestPut({request,env}){
    c.status==='published'&&oldStatuses.get(c.id)!=='published'&&c.mode.includes('self-paced')
   );
   for(const course of newlyPublished){
+   if(course.courseLanguage==='en-ar-tr-ru-es')
+    return json({error:'multilingual_course_release_required',courseId:course.id,missing:['independently_reviewed_material_and_exam_for_each_language','language_specific_learner_access']},409);
    const gate=await env.MAIC_DB.prepare(`
     SELECT m.course_id,
      EXISTS(

@@ -61,18 +61,29 @@ export function validateDocument(src){
   const status=c.status;
   if(!str(c.ar,130)||!str(c.en,130)||!mode.length||!['preparing','published','archived'].includes(status))throw Error('Invalid course');
   const level=str(c.level,30)||'all';if(!['all','beginner','intermediate','advanced'].includes(level))throw Error('Invalid course level');
-  const courseLanguage=str(c.courseLanguage,30)||'ar';if(!['ar','en','bilingual','other'].includes(courseLanguage))throw Error('Invalid course language');
+  const courseLanguage=str(c.courseLanguage,30)||'ar';if(!['ar','en','bilingual','other','en-ar-tr-ru-es'].includes(courseLanguage))throw Error('Invalid course language');
   const currency=str(c.feeCurrency,10)||'USD';if(!['USD','IQD','EUR','GBP','CAD','AED','SAR'].includes(currency))throw Error('Invalid fee currency');
   const feeAmount=str(c.feeAmount,20);
   if(feeAmount&&(!/^(?:0|[1-9][0-9]{0,7})(?:\.[0-9]{1,2})?$/.test(feeAmount)||Number(feeAmount)>10000000))throw Error('Invalid course fee');
   const imageSlot=str(c.imageSlot,30);if(imageSlot&&!['management','marketing','hr'].includes(imageSlot))throw Error('Invalid course image');
   const durationHours=c.durationHours==null||c.durationHours===''?null:Number(c.durationHours);if(durationHours!==null&&(!Number.isFinite(durationHours)||durationHours<=0||durationHours>10000))throw Error('Invalid duration hours');
+  const localized={};
+  if(c.localized!=null){
+   if(typeof c.localized!=='object'||Array.isArray(c.localized))throw Error('Invalid localized course outline');
+   for(const lang of ['tr','ru','es']){
+    const v=c.localized[lang];if(v==null)continue;
+    if(typeof v!=='object'||!str(v.title,130))throw Error('Invalid localized course outline');
+    localized[lang]={title:str(v.title,130),area:str(v.area,100),description:str(v.description,5000),
+     objectives:str(v.objectives,5000),syllabus:str(v.syllabus,5000),requirements:str(v.requirements,2000)};
+   }
+  }
+  if(courseLanguage==='en-ar-tr-ru-es'&&['tr','ru','es'].some(lang=>!localized[lang]||['description','objectives','syllabus','requirements','area'].some(k=>!localized[lang][k])))throw Error('Missing language outline');
   return {id:c.id,ar:str(c.ar,130),en:str(c.en,130),areaAr:str(c.areaAr,100),areaEn:str(c.areaEn,100),
    descriptionAr:str(c.descriptionAr,5000),descriptionEn:str(c.descriptionEn,5000),
    objectivesAr:str(c.objectivesAr,5000),objectivesEn:str(c.objectivesEn,5000),
    syllabusAr:str(c.syllabusAr,5000),syllabusEn:str(c.syllabusEn,5000),
    requirementsAr:str(c.requirementsAr,2000),requirementsEn:str(c.requirementsEn,2000),
-   instructor:str(c.instructor,180),duration:str(c.duration,100),durationHours,durationProposed:c.durationProposed===true,imageSlot,level,courseLanguage,
+   instructor:str(c.instructor,180),duration:str(c.duration,100),durationHours,durationProposed:c.durationProposed===true,imageSlot,level,courseLanguage,...(Object.keys(localized).length?{localized}:{}),
    feeAmount,feeCurrency:currency,mode,status};
  });
  ids.clear();

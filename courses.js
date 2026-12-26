@@ -927,7 +927,7 @@ const MAIC_COURSE_CATALOG=[
     ],
     "status": "preparing",
     "level": "beginner",
-    "courseLanguage": "bilingual",
+    "courseLanguage": "en-ar-tr-ru-es",
     "duration": "",
     "durationHours": null,
     "durationProposed": false,
@@ -936,7 +936,33 @@ const MAIC_COURSE_CATALOG=[
     "feeCurrency": "USD",
     "imageSlot": "",
     "requirementsEn": "No prior qualification required. Basic computer and internet skills are recommended.",
-    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت."
+    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت.",
+    "localized": {
+      "tr": {
+        "title": "Kamu Hukukunun Temelleri",
+        "area": "Hukuk ve Kamu Yönetimi",
+        "description": "Anayasa ve idare hukukunu, kamu kurumlarının yetkilerini, bireysel hakları ve hesap verebilirlik ilkelerini karşılaştırmalı örneklerle inceleyin.",
+        "objectives": "Kamu hukuku ile özel hukuku ayırt edin.\nAnayasal ilkeleri ve idarenin yetkilerini açıklayın.\nKamu yetkisi ve bireysel haklarla ilgili varsayımsal bir vakayı analiz edin.",
+        "syllabus": "Anayasal temeller ve hukukun üstünlüğü\nİdare hukuku ve kamu kurumları\nKamu yetkileri, bireysel haklar ve hesap verebilirlik\nKarşılaştırmalı vaka analizi ve hukuk araştırması",
+        "requirements": "Ön yeterlilik gerekmez. Temel bilgisayar ve internet becerileri önerilir."
+      },
+      "ru": {
+        "title": "Основы публичного права",
+        "area": "Право и государственное управление",
+        "description": "Изучите конституционное и административное право, полномочия государственных институтов, права личности и принципы подотчётности на сравнительных примерах.",
+        "objectives": "Различать публичное и частное право.\nОбъяснять конституционные принципы и полномочия администрации.\nАнализировать учебный пример, связанный с публичной властью и правами личности.",
+        "syllabus": "Конституционные основы и верховенство права\nАдминистративное право и государственные институты\nПубличные полномочия, права личности и подотчётность\nСравнительный анализ дел и правовое исследование",
+        "requirements": "Предварительная квалификация не требуется. Рекомендуются базовые навыки работы с компьютером и интернетом."
+      },
+      "es": {
+        "title": "Fundamentos del Derecho Público",
+        "area": "Derecho y Administración Pública",
+        "description": "Explore el derecho constitucional y administrativo, las competencias de las instituciones públicas, los derechos individuales y la rendición de cuentas mediante ejemplos comparados.",
+        "objectives": "Distinguir el derecho público del privado.\nExplicar los principios constitucionales y las competencias administrativas.\nAnalizar un caso hipotético sobre autoridad pública y derechos individuales.",
+        "syllabus": "Fundamentos constitucionales y Estado de derecho\nDerecho administrativo e instituciones públicas\nPotestades públicas, derechos individuales y rendición de cuentas\nAnálisis comparado de casos e investigación jurídica",
+        "requirements": "No se requiere una cualificación previa. Se recomiendan habilidades básicas de informática e internet."
+      }
+    }
   },
   {
     "id": "political-science",
@@ -955,7 +981,7 @@ const MAIC_COURSE_CATALOG=[
     ],
     "status": "preparing",
     "level": "beginner",
-    "courseLanguage": "bilingual",
+    "courseLanguage": "en-ar-tr-ru-es",
     "duration": "",
     "durationHours": null,
     "durationProposed": false,
@@ -964,7 +990,33 @@ const MAIC_COURSE_CATALOG=[
     "feeCurrency": "USD",
     "imageSlot": "",
     "requirementsEn": "No prior qualification required. Basic computer and internet skills are recommended.",
-    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت."
+    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت.",
+    "localized": {
+      "tr": {
+        "title": "Siyaset Biliminin Temelleri",
+        "area": "Siyaset Bilimi ve Yönetişim",
+        "description": "Siyasi fikirleri, kurumları, yönetişimi, kamu politikalarını ve siyasi davranışları karşılaştırmalı ve kanıta dayalı yaklaşımlarla inceleyin.",
+        "objectives": "Temel siyasi kavramları ve kurumsal düzenlemeleri tanımlayın.\nSiyasi sistemleri ve politika süreçlerini karşılaştırın.\nSiyasi bir konuyu analiz ederken kanıtları değerlendirin.",
+        "syllabus": "Siyasi düşünce ve temel kavramlar\nKarşılaştırmalı siyasi kurumlar ve sistemler\nKamu politikası, yönetişim ve katılım\nSiyasi analiz ve araştırma yöntemleri",
+        "requirements": "Ön yeterlilik gerekmez. Temel bilgisayar ve internet becerileri önerilir."
+      },
+      "ru": {
+        "title": "Основы политической науки",
+        "area": "Политология и управление",
+        "description": "Изучите политические идеи, институты, управление, государственную политику и политическое поведение с помощью сравнительного анализа и доказательных подходов.",
+        "objectives": "Определять ключевые политические понятия и институциональные структуры.\nСравнивать политические системы и процессы формирования политики.\nОценивать доказательства при анализе политического вопроса.",
+        "syllabus": "Политическая мысль и основные понятия\nСравнительные политические институты и системы\nГосударственная политика, управление и участие\nПолитический анализ и методы исследования",
+        "requirements": "Предварительная квалификация не требуется. Рекомендуются базовые навыки работы с компьютером и интернетом."
+      },
+      "es": {
+        "title": "Fundamentos de Ciencias Políticas",
+        "area": "Ciencias Políticas y Gobernanza",
+        "description": "Estudie ideas políticas, instituciones, gobernanza, políticas públicas y comportamiento político mediante enfoques comparados y basados en evidencia.",
+        "objectives": "Identificar conceptos políticos y estructuras institucionales clave.\nComparar sistemas políticos y procesos de formulación de políticas.\nEvaluar la evidencia al analizar un problema político.",
+        "syllabus": "Pensamiento político y conceptos fundamentales\nInstituciones y sistemas políticos comparados\nPolíticas públicas, gobernanza y participación\nAnálisis político y métodos de investigación",
+        "requirements": "No se requiere una cualificación previa. Se recomiendan habilidades básicas de informática e internet."
+      }
+    }
   },
   {
     "id": "alternative-medicine",
@@ -983,7 +1035,7 @@ const MAIC_COURSE_CATALOG=[
     ],
     "status": "preparing",
     "level": "beginner",
-    "courseLanguage": "bilingual",
+    "courseLanguage": "en-ar-tr-ru-es",
     "duration": "",
     "durationHours": null,
     "durationProposed": false,
@@ -992,7 +1044,33 @@ const MAIC_COURSE_CATALOG=[
     "feeCurrency": "USD",
     "imageSlot": "",
     "requirementsEn": "No prior qualification required. Basic computer and internet skills are recommended.",
-    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت."
+    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت.",
+    "localized": {
+      "tr": {
+        "title": "Tamamlayıcı ve Alternatif Tıbbın Temelleri",
+        "area": "Sağlık ve İyi Oluş Eğitimi",
+        "description": "Tamamlayıcı ve alternatif sağlık yaklaşımlarını, tarihçelerini, kanıtların sınırlarını, güvenliği ve mesleki sınırları inceleyin. Klinik olmayan giriş düzeyi eğitimdir.",
+        "objectives": "Tamamlayıcı, alternatif ve geleneksel tıbbi bakımı ayırt edin.\nSağlık iddialarının kanıt kalitesini ve sınırlarını değerlendirin.\nGüvenlik risklerini, olası etkileşimleri ve uzman görüşüne ne zaman başvurulacağını tanıyın.",
+        "syllabus": "Tarih, tanımlar ve yaygın tamamlayıcı yaklaşımlar\nAraştırmaların ve sağlık iddialarının değerlendirilmesi\nGüvenlik, etkileşimler ve bilinçli karar verme\nEtik, mesleki sınırlar ve uygun yönlendirme",
+        "requirements": "Ön yeterlilik gerekmez. Temel bilgisayar ve internet becerileri önerilir."
+      },
+      "ru": {
+        "title": "Основы комплементарной и альтернативной медицины",
+        "area": "Просвещение в области здоровья и благополучия",
+        "description": "Изучите комплементарные и альтернативные подходы к здоровью, их историю, ограничения доказательной базы, безопасность и профессиональные границы. Вводный неклинический курс.",
+        "objectives": "Различать комплементарную, альтернативную и традиционную медицинскую помощь.\nОценивать качество и ограничения доказательств медицинских заявлений.\nРаспознавать риски, возможные взаимодействия и необходимость консультации лицензированного специалиста.",
+        "syllabus": "История, определения и распространённые подходы\nОценка исследований и заявлений о здоровье\nБезопасность, взаимодействия и информированный выбор\nЭтика, границы практики и направление к специалисту",
+        "requirements": "Предварительная квалификация не требуется. Рекомендуются базовые навыки работы с компьютером и интернетом."
+      },
+      "es": {
+        "title": "Fundamentos de Medicina Complementaria y Alternativa",
+        "area": "Educación en Salud y Bienestar",
+        "description": "Conozca los enfoques complementarios y alternativos, sus orígenes, los límites de la evidencia, su seguridad y los límites profesionales. Curso introductorio no clínico.",
+        "objectives": "Distinguir la atención complementaria, alternativa y convencional.\nEvaluar la calidad y los límites de la evidencia de las afirmaciones de salud.\nReconocer riesgos, posibles interacciones y cuándo consultar a un profesional autorizado.",
+        "syllabus": "Historia, definiciones y enfoques complementarios habituales\nEvaluación de investigaciones y afirmaciones de salud\nSeguridad, interacciones y decisiones informadas\nÉtica, alcance profesional y derivación adecuada",
+        "requirements": "No se requiere una cualificación previa. Se recomiendan habilidades básicas de informática e internet."
+      }
+    }
   },
   {
     "id": "dermatology-skin-health",
@@ -1011,7 +1089,7 @@ const MAIC_COURSE_CATALOG=[
     ],
     "status": "preparing",
     "level": "beginner",
-    "courseLanguage": "bilingual",
+    "courseLanguage": "en-ar-tr-ru-es",
     "duration": "",
     "durationHours": null,
     "durationProposed": false,
@@ -1020,7 +1098,33 @@ const MAIC_COURSE_CATALOG=[
     "feeCurrency": "USD",
     "imageSlot": "",
     "requirementsEn": "No prior qualification required. Basic computer and internet skills are recommended.",
-    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت."
+    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت.",
+    "localized": {
+      "tr": {
+        "title": "Dermatoloji ve Cilt Sağlığının Temelleri",
+        "area": "Cilt Sağlığı ve İyi Oluş Eğitimi",
+        "description": "Normal cilt yapısını, cilt bariyerini, günlük hijyeni, güneşten korunmayı ve güvenli kozmetik bakımı öğrenin. Klinik olmayan bu kurs teşhis veya tedavi değil, profesyonel değerlendirme gerektiren durumları tanımayı amaçlar.",
+        "objectives": "Normal cilt yapısını ve bariyer işlevini açıklayın.\nTemel bakım, hijyen ve güneşten korunma uygulamalarını karşılaştırın.\nBir cilt sorununun ne zaman yetkili bir uzmana yönlendirilmesi gerektiğini tanıyın.",
+        "syllabus": "Cilt yapısı, işlevi ve bariyeri\nCilt tipleri, çevresel etkiler ve günlük bakım\nKozmetik ürün güvenliği, hijyen ve güneşten korunma\nYaygın sorunlar, mesleki sınırlar ve yönlendirme",
+        "requirements": "Ön yeterlilik gerekmez. Temel bilgisayar ve internet becerileri önerilir."
+      },
+      "ru": {
+        "title": "Основы дерматологии и здоровья кожи",
+        "area": "Просвещение в области здоровья кожи",
+        "description": "Изучите строение здоровой кожи, кожный барьер, ежедневную гигиену, защиту от солнца и безопасный косметический уход. Неклинический курс учит распознавать ситуации, требующие оценки специалиста, но не диагностировать или лечить заболевания.",
+        "objectives": "Описывать строение кожи и её барьерную функцию.\nСравнивать базовый уход, гигиену и солнцезащитные меры.\nРаспознавать ситуации, требующие обращения к лицензированному специалисту.",
+        "syllabus": "Строение, функции и барьер кожи\nТипы кожи, влияние среды и ежедневный уход\nБезопасность косметических средств, гигиена и защита от солнца\nРаспространённые проблемы, профессиональные границы и направление к специалисту",
+        "requirements": "Предварительная квалификация не требуется. Рекомендуются базовые навыки работы с компьютером и интернетом."
+      },
+      "es": {
+        "title": "Fundamentos de Dermatología y Salud de la Piel",
+        "area": "Educación en Salud y Bienestar de la Piel",
+        "description": "Aprenda la estructura de la piel normal, la barrera cutánea, la higiene diaria, la protección solar y el cuidado cosmético seguro. El curso no clínico enseña a reconocer situaciones que requieren evaluación profesional, sin diagnosticar ni tratar enfermedades.",
+        "objectives": "Describir la estructura normal y la función de barrera de la piel.\nComparar rutinas básicas de cuidado, higiene y protección solar.\nReconocer cuándo una preocupación cutánea requiere evaluación profesional.",
+        "syllabus": "Estructura, funciones y barrera de la piel\nTipos de piel, influencias ambientales y cuidado diario\nSeguridad de cosméticos, higiene y protección solar\nPreocupaciones comunes, límites profesionales y derivación",
+        "requirements": "No se requiere una cualificación previa. Se recomiendan habilidades básicas de informática e internet."
+      }
+    }
   },
   {
     "id": "cosmetic-makeup",
@@ -1039,7 +1143,7 @@ const MAIC_COURSE_CATALOG=[
     ],
     "status": "preparing",
     "level": "beginner",
-    "courseLanguage": "bilingual",
+    "courseLanguage": "en-ar-tr-ru-es",
     "duration": "",
     "durationHours": null,
     "durationProposed": false,
@@ -1048,7 +1152,33 @@ const MAIC_COURSE_CATALOG=[
     "feeCurrency": "USD",
     "imageSlot": "",
     "requirementsEn": "No prior qualification required. Basic computer and internet skills are recommended.",
-    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت."
+    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت.",
+    "localized": {
+      "tr": {
+        "title": "Profesyonel Kozmetik Makyaj",
+        "area": "Güzellik ve Makyaj Sanatı",
+        "description": "Günlük, özel gün ve editoryal makyaj için renk uyumu, hijyen, ürün seçimi ve müşteri danışmanlığına odaklanan temel profesyonel beceriler geliştirin.",
+        "objectives": "İstenen görünüme uygun araçları ve ürünleri seçin.\nRenk teorisini, ten uyumunu ve yüz dengesini açıklayın.\nBelirli bir etkinlik için hijyenik makyaj uygulamasını planlayın ve uygulayın.",
+        "syllabus": "Araçlar, ürünler ve profesyonel hijyen\nTen, alt tonlar ve renk teorisi\nGöz, kaş, dudak ve dengeli makyaj uygulaması\nMüşteri danışmanlığı, özel günler ve portfolyo planlama",
+        "requirements": "Ön yeterlilik gerekmez. Temel bilgisayar ve internet becerileri önerilir."
+      },
+      "ru": {
+        "title": "Профессиональный косметический макияж",
+        "area": "Красота и искусство макияжа",
+        "description": "Освойте базовые профессиональные навыки повседневного, праздничного и редакционного макияжа с акцентом на гармонию цвета, гигиену, подбор средств и консультации клиентов.",
+        "objectives": "Подбирать инструменты и средства для выбранного образа.\nОбъяснять теорию цвета, подбор оттенков и баланс черт лица.\nПланировать и выполнять гигиеничное нанесение макияжа для конкретного события.",
+        "syllabus": "Инструменты, средства и профессиональная гигиена\nТон кожи, подтон и теория цвета\nМакияж глаз, бровей, губ и баланс лица\nКонсультация клиента, образы для событий и планирование портфолио",
+        "requirements": "Предварительная квалификация не требуется. Рекомендуются базовые навыки работы с компьютером и интернетом."
+      },
+      "es": {
+        "title": "Maquillaje Cosmético Profesional",
+        "area": "Belleza y Arte del Maquillaje",
+        "description": "Desarrolle habilidades profesionales básicas de maquillaje cotidiano, de ocasión y editorial, con énfasis en armonía del color, higiene, selección de productos y asesoría al cliente.",
+        "objectives": "Seleccionar herramientas y productos adecuados para el aspecto deseado.\nExplicar la teoría del color, la correspondencia de tonos y el equilibrio facial.\nPlanificar y practicar una aplicación higiénica para una ocasión específica.",
+        "syllabus": "Herramientas, productos e higiene profesional\nTono de piel, subtonos y teoría del color\nOjos, cejas, labios y aplicación equilibrada\nAsesoría al cliente, looks de ocasión y planificación del portafolio",
+        "requirements": "No se requiere una cualificación previa. Se recomiendan habilidades básicas de informática e internet."
+      }
+    }
   },
   {
     "id": "cinematic-makeup",
@@ -1067,7 +1197,7 @@ const MAIC_COURSE_CATALOG=[
     ],
     "status": "preparing",
     "level": "beginner",
-    "courseLanguage": "bilingual",
+    "courseLanguage": "en-ar-tr-ru-es",
     "duration": "",
     "durationHours": null,
     "durationProposed": false,
@@ -1076,6 +1206,32 @@ const MAIC_COURSE_CATALOG=[
     "feeCurrency": "USD",
     "imageSlot": "",
     "requirementsEn": "No prior qualification required. Basic computer and internet skills are recommended.",
-    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت."
+    "requirementsAr": "لا يتطلب مؤهلاً سابقاً. يُنصح بمهارات أساسية في استخدام الحاسوب والإنترنت.",
+    "localized": {
+      "tr": {
+        "title": "Sinema Makyajı ve Özel Efekt Sanatı",
+        "area": "Sinema ve Özel Efekt Makyajı",
+        "description": "Sinema ve televizyon makyajı, karakter tasarımı, devamlılık, ışık ve cilde uygun malzemelerle temel, girişimsel olmayan özel efekt yöntemlerini inceleyin.",
+        "objectives": "Senaryoya ve kamera düzenine uygun bir karakter makyajı tasarlayın.\nIşık, devamlılık ve güvenli çalışma yöntemlerini açıklayın.\nÇıkarılabilir, cilde uygun giriş düzeyi karakter protezini planlayın ve sonucu belgeleyin.",
+        "syllabus": "Film makyajı rolleri, senaryo analizi ve karakter konseptleri\nKamera, ışık, renk ve devamlılık\nCilde uygun çıkarılabilir protez kavramları ve hijyen\nKarakter görünümünün belgelenmesi ve portfolyo sunumu",
+        "requirements": "Ön yeterlilik gerekmez. Temel bilgisayar ve internet becerileri önerilir."
+      },
+      "ru": {
+        "title": "Киногрим и искусство спецэффектов",
+        "area": "Грим для кино и спецэффектов",
+        "description": "Изучите грим для кино и телевидения, дизайн персонажа, непрерывность образа, освещение и основы неинвазивных спецэффектов с безопасными для кожи материалами и производственной гигиеной.",
+        "objectives": "Разрабатывать концепцию грима персонажа по сценарию и условиям съёмки.\nОбъяснять освещение, непрерывность образа и безопасные методы работы.\nПланировать съёмный безопасный для кожи элемент грима и документировать результат.",
+        "syllabus": "Роли грима в кино, разбор сценария и концепции персонажей\nКамера, освещение, цвет и непрерывность образа\nСъёмные безопасные для кожи элементы грима и гигиена\nДокументирование образа персонажа и презентация портфолио",
+        "requirements": "Предварительная квалификация не требуется. Рекомендуются базовые навыки работы с компьютером и интернетом."
+      },
+      "es": {
+        "title": "Maquillaje Cinematográfico y Arte de Efectos Especiales",
+        "area": "Maquillaje de Cine y Efectos Especiales",
+        "description": "Explore el maquillaje para cine y televisión, el diseño de personajes, la continuidad, la iluminación y técnicas introductorias no invasivas de efectos especiales con materiales seguros para la piel y normas de higiene.",
+        "objectives": "Diseñar un concepto de maquillaje de personaje adecuado al guion y a la cámara.\nExplicar la iluminación, la continuidad y las prácticas de trabajo seguras.\nPlanificar un elemento protésico introductorio, removible y seguro para la piel, y documentar el resultado.",
+        "syllabus": "Funciones del maquillaje cinematográfico, desglose del guion y conceptos de personaje\nCámara, iluminación, color y continuidad\nConceptos de prótesis removibles seguras para la piel e higiene\nDocumentación del aspecto del personaje y presentación del portafolio",
+        "requirements": "No se requiere una cualificación previa. Se recomiendan habilidades básicas de informática e internet."
+      }
+    }
   }
 ];
