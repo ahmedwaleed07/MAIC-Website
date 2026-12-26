@@ -21,7 +21,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -46,13 +45,10 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
-    "imageSlot": "marketing",
-    "durationHours": 3,
-    "durationProposed": true
+    "imageSlot": "marketing"
   },
   {
     "id": "management-foundations",
@@ -74,13 +70,10 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
-    "imageSlot": "management",
-    "durationHours": 3,
-    "durationProposed": true
+    "imageSlot": "management"
   },
   {
     "id": "human-resources",
@@ -102,13 +95,10 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
-    "imageSlot": "hr",
-    "durationHours": 3,
-    "durationProposed": true
+    "imageSlot": "hr"
   },
   {
     "id": "business-finance-accounting",
@@ -130,7 +120,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -155,7 +144,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -180,7 +168,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -205,7 +192,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -230,7 +216,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -255,7 +240,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -280,7 +264,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -305,7 +288,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -330,7 +312,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -355,7 +336,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -380,7 +360,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -405,7 +384,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -430,7 +408,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -455,7 +432,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -480,7 +456,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -505,7 +480,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -530,7 +504,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -555,7 +528,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -580,7 +552,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -605,7 +576,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -630,7 +600,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -655,7 +624,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -680,7 +648,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -705,7 +672,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -730,7 +696,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -755,7 +720,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -780,7 +744,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -805,7 +768,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -830,7 +792,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -855,7 +816,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -880,7 +840,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -905,7 +864,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "bilingual",
-    "duration": "",
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD"
@@ -928,9 +886,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "en-ar-tr-ru-es",
-    "duration": "",
-    "durationHours": null,
-    "durationProposed": false,
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
@@ -982,9 +937,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "en-ar-tr-ru-es",
-    "duration": "",
-    "durationHours": null,
-    "durationProposed": false,
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
@@ -1036,9 +988,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "en-ar-tr-ru-es",
-    "duration": "",
-    "durationHours": null,
-    "durationProposed": false,
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
@@ -1090,9 +1039,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "en-ar-tr-ru-es",
-    "duration": "",
-    "durationHours": null,
-    "durationProposed": false,
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
@@ -1144,9 +1090,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "en-ar-tr-ru-es",
-    "duration": "",
-    "durationHours": null,
-    "durationProposed": false,
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
@@ -1198,9 +1141,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "beginner",
     "courseLanguage": "en-ar-tr-ru-es",
-    "duration": "",
-    "durationHours": null,
-    "durationProposed": false,
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
@@ -1255,9 +1195,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "all",
     "courseLanguage": "bilingual",
-    "duration": "",
-    "durationHours": null,
-    "durationProposed": false,
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
@@ -1283,9 +1220,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "all",
     "courseLanguage": "bilingual",
-    "duration": "",
-    "durationHours": null,
-    "durationProposed": false,
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
@@ -1311,9 +1245,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "all",
     "courseLanguage": "bilingual",
-    "duration": "",
-    "durationHours": null,
-    "durationProposed": false,
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
@@ -1339,9 +1270,6 @@ const MAIC_COURSE_CATALOG=[
     "status": "preparing",
     "level": "all",
     "courseLanguage": "bilingual",
-    "duration": "",
-    "durationHours": null,
-    "durationProposed": false,
     "instructor": "",
     "feeAmount": "",
     "feeCurrency": "USD",
@@ -1362,7 +1290,6 @@ const MAIC_COURSE_CATALOG=[
     "requirementsAr": "القدرة على قراءة النصوص وكتابتها بالعربية والإنجليزية.",
     "requirementsEn": "Reading and writing proficiency in Arabic and English.",
     "instructor": "",
-    "duration": "",
     "imageSlot": "",
     "level": "intermediate",
     "courseLanguage": "bilingual",
