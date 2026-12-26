@@ -40,6 +40,11 @@ function courseDuration(c){
  return tx(c.duration||'')||t('toConfirm');
 }
 const coursesWithPhotos = new Set([
+  "business-english",
+  "project-coaching",
+  "career-coaching",
+  "business-strategy",
+  "arabic-english-medical-translation",
   "public-law",
   "political-science",
   "alternative-medicine",

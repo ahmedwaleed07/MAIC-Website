@@ -179,3 +179,10 @@
 .maic-course-photo-cinematic-makeup{background-image:url('./assets/course-cinematic-makeup.webp');background-size:cover;background-position:center}
 
 .maic-course-language-list{color:var(--gold-lite);font-size:13px;line-height:1.7;margin:0}.maic-outline-select{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px;color:var(--cream)}.maic-outline-select select{max-width:100%;min-width:150px;background:#102d41;color:var(--cream);border:1px solid var(--maic-frame-gold);border-radius:8px;padding:9px 14px}
+
+/* Approved restored coaching courses and medical translation. */
+.maic-course-photo-business-english{background-image:url('./assets/course-business-english.webp');background-size:cover;background-position:center}
+.maic-course-photo-project-coaching{background-image:url('./assets/course-project-coaching.webp');background-size:cover;background-position:center}
+.maic-course-photo-career-coaching{background-image:url('./assets/course-career-coaching.webp');background-size:cover;background-position:center}
+.maic-course-photo-business-strategy{background-image:url('./assets/course-business-strategy.webp');background-size:cover;background-position:center}
+.maic-course-photo-arabic-english-medical-translation{background-image:url('./assets/course-arabic-english-medical-translation.webp');background-size:cover;background-position:center}
