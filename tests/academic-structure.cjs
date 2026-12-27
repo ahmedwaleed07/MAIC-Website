@@ -17,7 +17,7 @@ html=setPage('courses:department:business:management-projects:self-paced');asser
 run('languagePack=ar;state.lang="ar";');html=setPage('courses');assert.match(html,/كلية الهندسة/);assert.match(html,/كلية علوم الرياضة/);
 html=setPage('courses:college:business');assert.match(html,/إدارة الأعمال وإدارة المشاريع/);assert.equal(count(html,'class="maic-academic-card"'),8);
 assert.match(run('renderStudentClub()'),/النادي الطلابي الرقمي/);
-assert.equal(run('pageTitle("courses:department:science-technology:software-data")'),'قسم هندسة البرمجيات وعلوم البيانات');
+assert.equal(run('pageTitle("courses:department:science-technology:software-data")'),'قسم علوم البرمجيات والبيانات');
 if(process.argv[2]){run('state.page="course:computer-network-engineering"');html=run('renderCourse()');assert.doesNotMatch(html,/learner\/\?course=computer-network-engineering/);assert.match(html,/هندسة شبكات الحاسوب|هندسة شبكات الكمبيوتر|هندسة شبكات الحاسبات|هندسة الشبكات/);}
 // Main menu is a two-level accordion: Colleges > individual colleges > departmental course links.
 assert.equal(run('navLabel("courses")'),'الكليات');

@@ -227,8 +227,8 @@ window.MAIC_ACADEMIC_STRUCTURE = {
         },
         {
           "id": "software-data",
-          "en": "Software Engineering and Data Science",
-          "ar": "هندسة البرمجيات وعلوم البيانات",
+          "en": "Software and Data Science",
+          "ar": "علوم البرمجيات والبيانات",
           "order": 3,
           "courseIds": [
             "full-stack-development",
@@ -239,9 +239,9 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "devops-automation"
           ],
           "localized": {
-            "es": "Ingeniería de software y ciencia de datos",
-            "ru": "Программная инженерия и наука о данных",
-            "tr": "Yazılım Mühendisliği ve Veri Bilimi"
+            "es": "Ciencias del software y de los datos",
+            "ru": "Наука о программном обеспечении и данных",
+            "tr": "Yazılım ve Veri Bilimi"
           },
           "kind": "department"
         },
