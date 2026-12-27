@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 54,
-  "sourceUpdatedAt": "2026-12-26T15:34:53.193Z",
-  "visibleCourseCount": 118,
-  "sourceRecords": 122,
+  "sourceRevision": 55,
+  "sourceUpdatedAt": "2026-12-27T23:18:24.243Z",
+  "visibleCourseCount": 143,
+  "sourceRecords": 147,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -23,7 +23,11 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "order": 1,
           "courseIds": [
             "computer-network-engineering",
-            "it-support"
+            "it-support",
+            "cloud-computing",
+            "devops-automation",
+            "network-administration-routing-switching",
+            "network-automation-with-python"
           ],
           "localized": {
             "es": "Ingeniería informática y de redes",
@@ -39,7 +43,11 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "order": 2,
           "courseIds": [
             "cybersecurity",
-            "digital-forensics-incident-response"
+            "digital-forensics-incident-response",
+            "network-security-firewalls",
+            "soc-operations-siem",
+            "cloud-security",
+            "identity-access-management"
           ],
           "localized": {
             "es": "Ingeniería de ciberseguridad",
@@ -53,7 +61,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Telecommunications Engineering",
           "ar": "هندسة الاتصالات",
           "order": 3,
-          "courseIds": [],
+          "courseIds": [
+            "telecommunications-engineering-fundamentals",
+            "rf-antenna-engineering",
+            "fiber-optic-networks",
+            "4g-5g-mobile-networks",
+            "voip-ip-telephony",
+            "microwave-satellite-communications"
+          ],
           "localized": {
             "es": "Ingeniería de telecomunicaciones",
             "ru": "Телекоммуникационная инженерия",
@@ -70,7 +85,9 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "bim-fundamentals-building-design",
             "construction-management",
             "occupational-health-safety",
-            "sustainable-cities"
+            "sustainable-cities",
+            "structural-analysis-concrete-design",
+            "highway-bridge-engineering"
           ],
           "localized": {
             "es": "Ingeniería de construcción, carreteras y puentes",
@@ -105,7 +122,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Electrical Engineering",
           "ar": "هندسة الكهرباء",
           "order": 6,
-          "courseIds": [],
+          "courseIds": [
+            "electrical-engineering-fundamentals",
+            "electrical-power-systems",
+            "electrical-installation-design",
+            "industrial-control-plc-programming",
+            "solar-pv-system-design",
+            "electrical-protection-earthing"
+          ],
           "localized": {
             "es": "Ingeniería eléctrica",
             "ru": "Электротехника",
@@ -119,7 +143,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "هندسة الميكانيك",
           "order": 7,
           "courseIds": [
-            "sustainable-product-design-for-engineers"
+            "sustainable-product-design-for-engineers",
+            "engineering-thermodynamics",
+            "hvac-engineering",
+            "mechanical-design-with-solidworks",
+            "hydraulics-pneumatics",
+            "industrial-machinery-maintenance"
           ],
           "localized": {
             "es": "Ingeniería mecánica",

@@ -228,3 +228,30 @@
 .maic-club-social svg{margin-inline-start:auto;width:17px;height:17px;color:var(--gold-lite)}
 .maic-club-card .btn{max-width:100%;white-space:normal;min-height:44px}.maic-club-invite-status{margin-top:12px;line-height:1.7;color:var(--gold-lite)}.maic-club-portal{display:inline-flex;gap:8px;align-items:center;margin-top:12px;color:var(--gold-lite);text-decoration:underline}.maic-club-portal svg{width:15px;height:15px}
 @media(max-width:700px){.maic-club-layout{grid-template-columns:minmax(0,1fr);gap:15px;margin-top:24px}.maic-club-card{padding:22px}}
+
+/* Approved MAIC Engineering course photography */
+.maic-course-photo-network-administration-routing-switching{background-image:url('./assets/course-network-administration-routing-switching.webp');background-size:cover;background-position:center}
+.maic-course-photo-network-automation-with-python{background-image:url('./assets/course-network-automation-with-python.webp');background-size:cover;background-position:center}
+.maic-course-photo-network-security-firewalls{background-image:url('./assets/course-network-security-firewalls.webp');background-size:cover;background-position:center}
+.maic-course-photo-soc-operations-siem{background-image:url('./assets/course-soc-operations-siem.webp');background-size:cover;background-position:center}
+.maic-course-photo-cloud-security{background-image:url('./assets/course-cloud-security.webp');background-size:cover;background-position:center}
+.maic-course-photo-identity-access-management{background-image:url('./assets/course-identity-access-management.webp');background-size:cover;background-position:center}
+.maic-course-photo-telecommunications-engineering-fundamentals{background-image:url('./assets/course-telecommunications-engineering-fundamentals.webp');background-size:cover;background-position:center}
+.maic-course-photo-rf-antenna-engineering{background-image:url('./assets/course-rf-antenna-engineering.webp');background-size:cover;background-position:center}
+.maic-course-photo-fiber-optic-networks{background-image:url('./assets/course-fiber-optic-networks.webp');background-size:cover;background-position:center}
+.maic-course-photo-4g-5g-mobile-networks{background-image:url('./assets/course-4g-5g-mobile-networks.webp');background-size:cover;background-position:center}
+.maic-course-photo-voip-ip-telephony{background-image:url('./assets/course-voip-ip-telephony.webp');background-size:cover;background-position:center}
+.maic-course-photo-microwave-satellite-communications{background-image:url('./assets/course-microwave-satellite-communications.webp');background-size:cover;background-position:center}
+.maic-course-photo-structural-analysis-concrete-design{background-image:url('./assets/course-structural-analysis-concrete-design.webp');background-size:cover;background-position:center}
+.maic-course-photo-highway-bridge-engineering{background-image:url('./assets/course-highway-bridge-engineering.webp');background-size:cover;background-position:center}
+.maic-course-photo-electrical-engineering-fundamentals{background-image:url('./assets/course-electrical-engineering-fundamentals.webp');background-size:cover;background-position:center}
+.maic-course-photo-electrical-power-systems{background-image:url('./assets/course-electrical-power-systems.webp');background-size:cover;background-position:center}
+.maic-course-photo-electrical-installation-design{background-image:url('./assets/course-electrical-installation-design.webp');background-size:cover;background-position:center}
+.maic-course-photo-industrial-control-plc-programming{background-image:url('./assets/course-industrial-control-plc-programming.webp');background-size:cover;background-position:center}
+.maic-course-photo-solar-pv-system-design{background-image:url('./assets/course-solar-pv-system-design.webp');background-size:cover;background-position:center}
+.maic-course-photo-electrical-protection-earthing{background-image:url('./assets/course-electrical-protection-earthing.webp');background-size:cover;background-position:center}
+.maic-course-photo-engineering-thermodynamics{background-image:url('./assets/course-engineering-thermodynamics.webp');background-size:cover;background-position:center}
+.maic-course-photo-hvac-engineering{background-image:url('./assets/course-hvac-engineering.webp');background-size:cover;background-position:center}
+.maic-course-photo-mechanical-design-with-solidworks{background-image:url('./assets/course-mechanical-design-with-solidworks.webp');background-size:cover;background-position:center}
+.maic-course-photo-hydraulics-pneumatics{background-image:url('./assets/course-hydraulics-pneumatics.webp');background-size:cover;background-position:center}
+.maic-course-photo-industrial-machinery-maintenance{background-image:url('./assets/course-industrial-machinery-maintenance.webp');background-size:cover;background-position:center}
