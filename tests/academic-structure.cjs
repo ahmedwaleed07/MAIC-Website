@@ -19,4 +19,12 @@ html=setPage('courses:college:business');assert.match(html,/إدارة الأع�
 assert.match(run('renderStudentClub()'),/النادي الطلابي الرقمي/);
 assert.equal(run('pageTitle("courses:department:science-technology:software-data")'),'قسم هندسة البرمجيات وعلوم البيانات');
 if(process.argv[2]){run('state.page="course:computer-network-engineering"');html=run('renderCourse()');assert.doesNotMatch(html,/learner\/\?course=computer-network-engineering/);assert.match(html,/هندسة شبكات الحاسوب|هندسة شبكات الكمبيوتر|هندسة شبكات الحاسبات|هندسة الشبكات/);}
+// Main menu is a two-level accordion: Colleges > individual colleges > departmental course links.
+assert.equal(run('navLabel("courses")'),'الكليات');
+let menu=run('academicMenuHTML()');assert.match(menu,/الكليات/);assert.match(menu,/قسم هندسة الحاسبات والشبكات/);
+assert.equal(count(menu,'class="maic-academic-menu-college"'),11);assert.equal(count(menu,'data-nav="courses:department:'),75);assert.doesNotMatch(menu,/data-nav="courses:all"/);
+assert.match(menu,/معهد الحرف اليدوية/);assert.doesNotMatch(menu,/قسم معهد الحرف اليدوية/);
+assert.match(run('renderHome()'),/data-nav="courses:all"/);
+run('languagePack=en;state.lang="en-US";');assert.equal(run('navLabel("courses")'),'Colleges');menu=run('academicMenuHTML()');assert.match(menu,/Department of Computer and Network Engineering/);assert.match(run('renderHome()'),/data-nav="courses:all">Explore courses/);
+for(const f of fs.readdirSync('i18n').filter(f=>f.endsWith('.json'))){env.locale=f.slice(0,-5);run('state.lang=locale');assert.ok(run('collegeNavLabel()').length>0);}
 console.log('PASS: 11 colleges, 75 departments and institutes, 118 mapped unique courses; routes, Arabic/English, cross-listing, empty departments, all courses and legacy format filters, student club and preparing enrollment gate');
