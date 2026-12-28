@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 58,
-  "sourceUpdatedAt": "2026-12-28T01:03:46.569Z",
-  "visibleCourseCount": 185,
-  "sourceRecords": 189,
+  "sourceRevision": 59,
+  "sourceUpdatedAt": "2026-12-28T01:24:25.563Z",
+  "visibleCourseCount": 193,
+  "sourceRecords": 197,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -690,7 +690,10 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "courseIds": [
             "public-law",
             "ai-governance-ethics",
-            "contracts-tender-management"
+            "contracts-tender-management",
+            "constitutional-law",
+            "administrative-law",
+            "human-rights-law-enforcement-due-process"
           ],
           "localized": {
             "es": "Derecho público",
@@ -706,7 +709,11 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "order": 2,
           "courseIds": [
             "international-law",
-            "legal-translation"
+            "legal-translation",
+            "law-of-treaties",
+            "international-dispute-resolution",
+            "international-human-rights-instruments",
+            "global-institutions"
           ],
           "localized": {
             "es": "Derecho internacional",
@@ -723,7 +730,10 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "courseIds": [
             "global-institutions",
             "international-relations",
-            "political-science"
+            "political-science",
+            "comparative-political-systems",
+            "public-policy-analysis",
+            "political-economy"
           ],
           "localized": {
             "es": "Ciencias políticas",
@@ -742,7 +752,8 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "international-law",
             "international-relations",
             "negotiation-conflict-management",
-            "event-conference-management"
+            "event-conference-management",
+            "diplomacy-ceremonial-international-protocol"
           ],
           "localized": {
             "es": "Relaciones internacionales y protocolo",
