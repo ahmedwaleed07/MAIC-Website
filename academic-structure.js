@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 60,
-  "sourceUpdatedAt": "2026-12-28T01:57:01.396Z",
-  "visibleCourseCount": 239,
-  "sourceRecords": 243,
+  "sourceRevision": 61,
+  "sourceUpdatedAt": "2026-12-28T02:08:54.849Z",
+  "visibleCourseCount": 244,
+  "sourceRecords": 248,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -976,7 +976,10 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "courseIds": [
             "diploma-in-journalism",
             "fundamentals-of-journalism",
-            "understanding-digital-journalism"
+            "understanding-digital-journalism",
+            "news-reporting-editing",
+            "investigative-journalism-media-ethics",
+            "open-source-research-source-verification"
           ],
           "localized": {
             "es": "Periodismo",
@@ -995,7 +998,8 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "video-editing-imovie-davinci-resolve",
             "entertainment-and-broadcast-media",
             "music-production",
-            "professional-photography"
+            "professional-photography",
+            "radio-television-presenting"
           ],
           "localized": {
             "es": "Medios de comunicación",
@@ -1037,7 +1041,9 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "marketing-communications",
             "professional-communication-practice",
             "negotiation-conflict-management",
-            "event-conference-management"
+            "event-conference-management",
+            "strategic-public-relations",
+            "crisis-communication-reputation-management"
           ],
           "localized": {
             "es": "Relaciones públicas",
