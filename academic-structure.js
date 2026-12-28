@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 56,
-  "sourceUpdatedAt": "2026-12-28T00:08:09.175Z",
-  "visibleCourseCount": 167,
-  "sourceRecords": 171,
+  "sourceRevision": 57,
+  "sourceUpdatedAt": "2026-12-28T00:42:57.777Z",
+  "visibleCourseCount": 170,
+  "sourceRecords": 174,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -459,7 +459,8 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "marketing-communications",
             "innovation-go-to-market",
             "brand-new-brand",
-            "marketing-specialist"
+            "marketing-specialist",
+            "b2b-sales-key-account-management"
           ],
           "localized": {
             "es": "Marketing y ventas directas",
@@ -477,7 +478,9 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "diploma-in-social-media-marketing-and-strategy",
             "marketing-specialist",
             "digital-content-creation",
-            "ecommerce-store-management"
+            "ecommerce-store-management",
+            "search-engine-optimization-seo",
+            "performance-marketing-digital-advertising-analytics"
           ],
           "localized": {
             "es": "Marketing digital y comercio electrónico",

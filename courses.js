@@ -2974,5 +2974,80 @@ const MAIC_COURSE_CATALOG=[
     "imageSlot": "",
     "feeAmount": "",
     "feeCurrency": "USD"
+  },
+  {
+    "id": "b2b-sales-key-account-management",
+    "en": "B2B Sales & Key Account Management",
+    "ar": "المبيعات بين الشركات وإدارة العملاء الرئيسيين",
+    "areaEn": "Marketing & Sales",
+    "areaAr": "التسويق والمبيعات",
+    "descriptionEn": "Develop a structured approach to business-to-business sales, customer relationship management and strategic account development, from qualifying prospects to planning long-term partnerships.",
+    "descriptionAr": "طوّر منهجية منظمة للمبيعات بين الشركات وإدارة علاقات العملاء وتنمية الحسابات الاستراتيجية، بدءاً من تأهيل العملاء المحتملين وصولاً إلى تخطيط الشراكات طويلة الأمد.",
+    "objectivesEn": "Identify qualified B2B prospects, decision-makers and customer needs.\nDevelop a consultative sales proposal and map the sales pipeline.\nPrepare a key-account plan with measurable relationship, retention and growth objectives.",
+    "objectivesAr": "حدّد العملاء المحتملين المؤهلين في قطاع الأعمال وصنّاع القرار واحتياجات العملاء.\nأعد عرض مبيعات استشارياً وخريطة لمراحل عملية البيع.\nضع خطة لإدارة العملاء الرئيسيين تتضمن أهدافاً قابلة للقياس للعلاقات والاحتفاظ بالعملاء والنمو.",
+    "syllabusEn": "B2B buying processes, prospect identification and qualification\nConsultative selling, discovery and value propositions\nSales pipeline management, negotiation and commercial proposals\nKey-account planning, service reviews, retention and performance indicators",
+    "syllabusAr": "عمليات الشراء بين الشركات وتحديد العملاء المحتملين وتأهيلهم\nالبيع الاستشاري واستكشاف الاحتياجات وعروض القيمة\nإدارة مراحل عملية البيع والتفاوض والعروض التجارية\nتخطيط إدارة العملاء الرئيسيين ومراجعة الخدمات والاحتفاظ بالعملاء ومؤشرات الأداء",
+    "requirementsEn": "No previous sales experience is required. Basic business communication and familiarity with spreadsheets are recommended.",
+    "requirementsAr": "لا تُشترط خبرة سابقة في المبيعات. يُنصح بمهارات أساسية في التواصل التجاري واستخدام جداول البيانات.",
+    "level": "beginner",
+    "courseLanguage": "bilingual",
+    "instructor": "",
+    "imageSlot": "",
+    "feeAmount": "",
+    "feeCurrency": "USD",
+    "mode": [
+      "self-paced"
+    ],
+    "status": "preparing"
+  },
+  {
+    "id": "search-engine-optimization-seo",
+    "en": "Search Engine Optimization – SEO",
+    "ar": "تحسين محركات البحث",
+    "areaEn": "Digital Marketing & E-Commerce",
+    "areaAr": "التسويق الإلكتروني والتجارة الإلكترونية",
+    "descriptionEn": "Explore ethical search engine optimization for websites, from audience search intent and content structure to technical accessibility and performance measurement.",
+    "descriptionAr": "التعرّف على الممارسات الأخلاقية لتحسين ظهور المواقع الإلكترونية في محركات البحث، بدءاً من نية البحث وبنية المحتوى وصولاً إلى سهولة الوصول التقني وقياس الأداء.",
+    "objectivesEn": "Identify relevant search queries and classify user search intent.\nEvaluate page content, page structure and common technical accessibility issues.\nInterpret organic search indicators and prioritize realistic improvements.",
+    "objectivesAr": "تحديد عبارات البحث ذات الصلة وتصنيف نية المستخدم في البحث.\nتقييم محتوى الصفحات وبنيتها والمشكلات التقنية الشائعة التي تؤثر في إمكانية الوصول.\nتفسير مؤشرات أداء البحث العضوي وترتيب التحسينات الواقعية حسب الأولوية.",
+    "syllabusEn": "Search engines, indexing concepts and search intent\nKeyword research and content planning\nOn-page structure, internal links and technical SEO fundamentals\nOrganic search analytics, audits and improvement plans",
+    "syllabusAr": "محركات البحث ومفاهيم الفهرسة ونية البحث\nبحث الكلمات المفتاحية وتخطيط المحتوى\nبنية الصفحات والروابط الداخلية وأساسيات التحسين التقني لمحركات البحث\nتحليل أداء البحث العضوي وتدقيق المواقع وخطط التحسين",
+    "requirementsEn": "Basic internet and computer skills are recommended; no previous SEO experience is required.",
+    "requirementsAr": "يُنصح بالإلمام بأساسيات استخدام الحاسوب والإنترنت، ولا تُشترط خبرة سابقة في تحسين محركات البحث.",
+    "level": "beginner",
+    "courseLanguage": "bilingual",
+    "instructor": "",
+    "imageSlot": "",
+    "feeAmount": "",
+    "feeCurrency": "USD",
+    "mode": [
+      "self-paced"
+    ],
+    "status": "preparing"
+  },
+  {
+    "id": "performance-marketing-digital-advertising-analytics",
+    "en": "Performance Marketing & Digital Advertising Analytics",
+    "ar": "التسويق القائم على الأداء وتحليل الإعلانات الرقمية",
+    "areaEn": "Digital Marketing & E-Commerce",
+    "areaAr": "التسويق الإلكتروني والتجارة الإلكترونية",
+    "descriptionEn": "Learn how to plan measurable digital advertising campaigns, interpret performance data and evaluate marketing outcomes through practical case studies and simulated campaigns.",
+    "descriptionAr": "تعلّم كيفية تخطيط الحملات الإعلانية الرقمية القابلة للقياس وتحليل بيانات الأداء وتقييم النتائج التسويقية من خلال دراسات الحالة والحملات المحاكية.",
+    "objectivesEn": "Translate business goals into measurable campaign objectives and key performance indicators.\nInterpret campaign metrics, attribution limitations and audience-level reporting.\nUse structured testing and performance analysis to recommend responsible campaign improvements.",
+    "objectivesAr": "حوّل أهداف الأعمال إلى أهداف حملات قابلة للقياس ومؤشرات أداء رئيسية.\nفسّر مقاييس الحملات وحدود الإسناد التسويقي والتقارير المرتبطة بالجمهور.\nاستخدم الاختبارات المنهجية وتحليل الأداء لاقتراح تحسينات مسؤولة للحملات.",
+    "syllabusEn": "Performance marketing foundations and campaign objectives\nDigital advertising channels, audiences and creative testing\nMeasurement, conversion metrics and attribution concepts\nCampaign optimization, reporting and simulated campaign review",
+    "syllabusAr": "أساسيات التسويق القائم على الأداء وأهداف الحملات\nقنوات الإعلان الرقمي والجمهور واختبار المواد الإبداعية\nالقياس ومؤشرات التحويل ومفاهيم الإسناد التسويقي\nتحسين الحملات وإعداد التقارير ومراجعة حملة محاكية",
+    "requirementsEn": "Basic digital marketing concepts and spreadsheet skills are recommended. No advertising account or personal advertising spend is required.",
+    "requirementsAr": "يُنصح بالإلمام بمفاهيم التسويق الرقمي الأساسية ومهارات جداول البيانات. لا يتطلب المقرر حساباً إعلانياً أو إنفاقاً إعلانياً شخصياً.",
+    "level": "intermediate",
+    "courseLanguage": "bilingual",
+    "instructor": "",
+    "imageSlot": "",
+    "feeAmount": "",
+    "feeCurrency": "USD",
+    "mode": [
+      "self-paced"
+    ],
+    "status": "preparing"
   }
 ];
