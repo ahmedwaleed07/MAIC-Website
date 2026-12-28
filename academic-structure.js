@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 62,
-  "sourceUpdatedAt": "2026-12-28T02:40:53.233Z",
-  "visibleCourseCount": 266,
-  "sourceRecords": 270,
+  "sourceRevision": 63,
+  "sourceUpdatedAt": "2026-12-28T04:11:54.235Z",
+  "visibleCourseCount": 295,
+  "sourceRecords": 299,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -1298,7 +1298,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "علم النفس",
           "order": 1,
           "courseIds": [
-            "introduction-psychology"
+            "introduction-psychology",
+            "cognitive-psychology",
+            "developmental-psychology",
+            "social-psychology",
+            "educational-psychology",
+            "behavioral-psychology"
           ],
           "localized": {
             "es": "Psicología",
@@ -1314,7 +1319,11 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "order": 2,
           "courseIds": [
             "instructional-design-foundations-applications",
-            "scientific-research-academic-methodology"
+            "scientific-research-academic-methodology",
+            "curriculum-design-development",
+            "teaching-strategies-classroom-management",
+            "educational-assessment-evaluation",
+            "educational-technology-digital-learning"
           ],
           "localized": {
             "es": "Currículo, enseñanza e investigación científica",
@@ -1328,7 +1337,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Kindergarten Education",
           "ar": "رياض الأطفال",
           "order": 3,
-          "courseIds": [],
+          "courseIds": [
+            "early-childhood-education-foundations",
+            "play-based-learning",
+            "preschool-classroom-management",
+            "child-safety-wellbeing",
+            "developmental-psychology",
+            "educational-psychology"
+          ],
           "localized": {
             "es": "Educación infantil",
             "ru": "Дошкольное образование",
@@ -1341,7 +1357,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "History",
           "ar": "التاريخ",
           "order": 4,
-          "courseIds": [],
+          "courseIds": [
+            "ancient-world-civilizations",
+            "history-of-mesopotamia",
+            "medieval-early-modern-world-history",
+            "modern-contemporary-world-history",
+            "history-islamic-civilization",
+            "historical-research-sources"
+          ],
           "localized": {
             "es": "Historia",
             "ru": "История",
@@ -1354,7 +1377,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Geography",
           "ar": "الجغرافيا",
           "order": 5,
-          "courseIds": [],
+          "courseIds": [
+            "physical-geography",
+            "human-geography",
+            "economic-geography",
+            "environmental-geography",
+            "cartography-map-reading",
+            "gis-geological-mapping"
+          ],
           "localized": {
             "es": "Geografía",
             "ru": "География",
@@ -1367,7 +1397,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Cultures and Religions",
           "ar": "الثقافات والأديان",
           "order": 6,
-          "courseIds": [],
+          "courseIds": [
+            "world-cultures-societies",
+            "comparative-study-religions",
+            "cultural-anthropology",
+            "intercultural-communication",
+            "cultural-heritage-preservation",
+            "history-islamic-civilization"
+          ],
           "localized": {
             "es": "Culturas y religiones",
             "ru": "Культуры и религии",
