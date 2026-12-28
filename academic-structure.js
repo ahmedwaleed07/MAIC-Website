@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 65,
-  "sourceUpdatedAt": "2026-12-28T09:32:11.089Z",
-  "visibleCourseCount": 351,
-  "sourceRecords": 355,
+  "sourceRevision": 66,
+  "sourceUpdatedAt": "2026-12-28T23:35:26.333Z",
+  "visibleCourseCount": 426,
+  "sourceRecords": 430,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -1723,6 +1723,312 @@ window.MAIC_ACADEMIC_STRUCTURE = {
         "es": "Facultad de Ciencias del Deporte",
         "ru": "Факультет спортивных наук",
         "tr": "Spor Bilimleri Fakültesi"
+      }
+    },
+    {
+      "id": "aerospace",
+      "en": "Aerospace College",
+      "ar": "كلية علوم وهندسة الطيران والفضاء",
+      "order": 12,
+      "localized": {
+        "es": "Facultad de Aeronáutica y Espacio",
+        "ru": "Аэрокосмический факультет",
+        "tr": "Havacılık ve Uzay Fakültesi"
+      },
+      "departments": [
+        {
+          "id": "aeronautical-engineering",
+          "en": "Aeronautical Engineering",
+          "ar": "هندسة الطيران",
+          "order": 1,
+          "localized": {
+            "es": "Ingeniería aeronáutica",
+            "ru": "Авиационная инженерия",
+            "tr": "Uçak Mühendisliği"
+          },
+          "kind": "department",
+          "courseIds": [
+            "fundamentals-aeronautical-engineering",
+            "aerodynamics-principles",
+            "aircraft-structures-materials",
+            "civil-aircraft-engine-principles",
+            "civil-aircraft-performance-flight-mechanics",
+            "engineering-thermodynamics"
+          ]
+        },
+        {
+          "id": "space-satellite-engineering",
+          "en": "Space and Satellite Engineering",
+          "ar": "هندسة الفضاء والأقمار الصناعية",
+          "order": 2,
+          "localized": {
+            "es": "Ingeniería espacial y de satélites",
+            "ru": "Космическая инженерия и спутниковые системы",
+            "tr": "Uzay ve Uydu Mühendisliği"
+          },
+          "kind": "department",
+          "courseIds": [
+            "introduction-space-science",
+            "civil-satellite-systems-fundamentals",
+            "earth-observation-remote-sensing",
+            "space-weather",
+            "civil-space-project-management",
+            "microwave-satellite-communications"
+          ]
+        },
+        {
+          "id": "avionics",
+          "en": "Avionics",
+          "ar": "إلكترونيات الطيران",
+          "order": 3,
+          "localized": {
+            "es": "Aviónica",
+            "ru": "Авиационная электроника",
+            "tr": "Aviyonik"
+          },
+          "kind": "department",
+          "courseIds": [
+            "civil-avionics-fundamentals",
+            "aircraft-electrical-and-electronic-systems",
+            "cockpit-instruments-and-displays",
+            "civil-aviation-navigation-and-communication-principles",
+            "avionics-documentation-and-quality-assurance",
+            "electrical-engineering-fundamentals"
+          ]
+        },
+        {
+          "id": "aircraft-maintenance",
+          "en": "Aircraft Maintenance",
+          "ar": "صيانة الطائرات",
+          "order": 4,
+          "localized": {
+            "es": "Mantenimiento de aeronaves",
+            "ru": "Техническое обслуживание воздушных судов",
+            "tr": "Uçak Bakımı"
+          },
+          "kind": "department",
+          "courseIds": [
+            "foundations-of-civil-aircraft-maintenance",
+            "maintenance-documentation-and-technical-records",
+            "airworthiness-awareness",
+            "civil-aircraft-structural-inspection-principles",
+            "civil-aircraft-mechanical-systems-overview",
+            "human-factors-in-aircraft-maintenance"
+          ]
+        },
+        {
+          "id": "aviation-airport-management",
+          "en": "Aviation and Airport Management",
+          "ar": "إدارة الطيران والمطارات",
+          "order": 5,
+          "localized": {
+            "es": "Gestión aeronáutica y aeroportuaria",
+            "ru": "Управление авиацией и аэропортами",
+            "tr": "Havacılık ve Havalimanı Yönetimi"
+          },
+          "kind": "department",
+          "courseIds": [
+            "airport-operations-management",
+            "airline-management",
+            "aviation-customer-service",
+            "airport-ground-handling",
+            "air-cargo-logistics",
+            "aviation-economics-sustainable-transport"
+          ]
+        },
+        {
+          "id": "aviation-safety",
+          "en": "Aviation Safety",
+          "ar": "السلامة الجوية",
+          "order": 6,
+          "localized": {
+            "es": "Seguridad operacional de la aviación",
+            "ru": "Безопасность полётов",
+            "tr": "Havacılık Emniyeti"
+          },
+          "kind": "department",
+          "courseIds": [
+            "aviation-safety-management-systems-sms",
+            "human-factors-aviation",
+            "aviation-risk-management",
+            "airport-emergency-preparedness",
+            "aviation-accident-investigation-reporting-principles",
+            "occupational-health-safety"
+          ]
+        },
+        {
+          "id": "civil-unmanned-aircraft",
+          "en": "Civil Unmanned Aircraft",
+          "ar": "الطائرات المسيّرة",
+          "order": 7,
+          "localized": {
+            "es": "Aeronaves civiles no tripuladas",
+            "ru": "Гражданские беспилотные летательные аппараты",
+            "tr": "Sivil İnsansız Hava Araçları"
+          },
+          "kind": "department",
+          "courseIds": [
+            "civil-drone-fundamentals",
+            "safe-civil-drone-operations",
+            "aerial-photography-with-drones",
+            "aerial-survey-and-mapping",
+            "civil-drone-applications-agriculture-environmental-monitoring",
+            "drone-data-privacy-and-ethics"
+          ]
+        },
+        {
+          "id": "air-traffic-control",
+          "en": "Air Traffic Control",
+          "ar": "السيطرة الجوية",
+          "order": 8,
+          "localized": {
+            "es": "Control del tráfico aéreo",
+            "ru": "Управление воздушным движением",
+            "tr": "Hava Trafik Kontrolü"
+          },
+          "kind": "department",
+          "courseIds": [
+            "air-traffic-control-fundamentals",
+            "civil-airspace-and-flight-rules",
+            "air-traffic-radio-communication",
+            "airport-tower-operations-fundamentals",
+            "aviation-meteorology",
+            "air-traffic-flow-management"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tourism-hospitality",
+      "en": "College of Tourism and Hospitality",
+      "ar": "كلية السياحة والفندقة",
+      "order": 13,
+      "departments": [
+        {
+          "id": "tourism-travel-guiding",
+          "en": "Tourism, Travel & Tour Guiding",
+          "ar": "السياحة والسفر والإرشاد السياحي",
+          "order": 1,
+          "kind": "department",
+          "courseIds": [
+            "tourism-travel-fundamentals",
+            "travel-agency-management",
+            "tour-itinerary-planning",
+            "professional-tour-guiding",
+            "travel-reservations-ticketing",
+            "cultural-heritage-preservation"
+          ],
+          "localized": {
+            "es": "Turismo, viajes y guía turística",
+            "ru": "Туризм, путешествия и экскурсионное дело",
+            "tr": "Turizm, Seyahat ve Turist Rehberliği"
+          }
+        },
+        {
+          "id": "cabin-crew-air-hospitality",
+          "en": "Cabin Crew & Air Hospitality",
+          "ar": "الضيافة الجوية",
+          "order": 2,
+          "kind": "department",
+          "courseIds": [
+            "cabin-crew-foundations",
+            "inflight-hospitality-service",
+            "cabin-safety-emergency-awareness",
+            "aviation-customer-service",
+            "aviation-english-passenger-communication",
+            "passenger-conflict-management"
+          ],
+          "localized": {
+            "es": "Tripulación de cabina y hospitalidad aérea",
+            "ru": "Бортпроводники и авиационное гостеприимство",
+            "tr": "Kabin Hizmetleri ve Havacılık Misafirperverliği"
+          }
+        },
+        {
+          "id": "hotel-management-front-office",
+          "en": "Hotel Management & Front Office",
+          "ar": "إدارة الفنادق والاستقبال",
+          "order": 3,
+          "kind": "department",
+          "courseIds": [
+            "hotel-management-fundamentals",
+            "hotel-front-office-reception",
+            "hotel-pms-reservations",
+            "hotel-housekeeping-supervision",
+            "hotel-guest-experience",
+            "hotel-revenue-management"
+          ],
+          "localized": {
+            "es": "Gestión hotelera y recepción",
+            "ru": "Гостиничный менеджмент и служба приёма",
+            "tr": "Otel Yönetimi ve Resepsiyon"
+          }
+        },
+        {
+          "id": "restaurant-management-guest-service",
+          "en": "Restaurant Management & Guest Service",
+          "ar": "إدارة المطاعم وخدمة الضيوف",
+          "order": 4,
+          "kind": "department",
+          "courseIds": [
+            "restaurant-operations-management",
+            "food-beverage-service",
+            "restaurant-captain-team-supervision",
+            "restaurant-menu-cost-control",
+            "restaurant-guest-relations",
+            "food-safety-hygiene"
+          ],
+          "localized": {
+            "es": "Gestión de restaurantes y atención al huésped",
+            "ru": "Ресторанный менеджмент и обслуживание гостей",
+            "tr": "Restoran Yönetimi ve Misafir Hizmetleri"
+          }
+        },
+        {
+          "id": "culinary-arts",
+          "en": "Culinary Arts",
+          "ar": "فنون الطهي",
+          "order": 5,
+          "kind": "department",
+          "courseIds": [
+            "culinary-arts-foundations",
+            "international-cuisine",
+            "pastry-bakery",
+            "professional-kitchen-organization",
+            "food-plating-dish-development",
+            "food-safety-hygiene"
+          ],
+          "localized": {
+            "es": "Artes culinarias",
+            "ru": "Кулинарное искусство",
+            "tr": "Mutfak Sanatları"
+          }
+        },
+        {
+          "id": "events-conferences-management",
+          "en": "Event & Conference Management",
+          "ar": "إدارة الفعاليات والمؤتمرات",
+          "order": 6,
+          "kind": "department",
+          "courseIds": [
+            "event-conference-management",
+            "diplomacy-ceremonial-international-protocol",
+            "event-budgeting-sponsorship",
+            "event-venue-logistics",
+            "trade-exhibition-management",
+            "event-marketing-promotion"
+          ],
+          "localized": {
+            "es": "Gestión de eventos y congresos",
+            "ru": "Управление мероприятиями и конференциями",
+            "tr": "Etkinlik ve Konferans Yönetimi"
+          }
+        }
+      ],
+      "localized": {
+        "es": "Facultad de Turismo y Hospitalidad",
+        "ru": "Факультет туризма и гостиничного дела",
+        "tr": "Turizm ve Otelcilik Fakültesi"
       }
     }
   ]
