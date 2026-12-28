@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 63,
-  "sourceUpdatedAt": "2026-12-28T04:11:54.235Z",
-  "visibleCourseCount": 295,
-  "sourceRecords": 299,
+  "sourceRevision": 64,
+  "sourceUpdatedAt": "2026-12-28T07:01:07.850Z",
+  "visibleCourseCount": 328,
+  "sourceRecords": 332,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -1433,7 +1433,10 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "courseIds": [
             "azure-ai-healthcare",
             "occupational-health-safety",
-            "healthcare-hospital-administration"
+            "healthcare-hospital-administration",
+            "patient-safety-healthcare-quality",
+            "health-records-information-management",
+            "healthcare-emergency-preparedness"
           ],
           "localized": {
             "es": "Administración sanitaria y seguridad laboral",
@@ -1447,7 +1450,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Physical Therapy",
           "ar": "العلاج الفيزيائي",
           "order": 2,
-          "courseIds": [],
+          "courseIds": [
+            "musculoskeletal-rehabilitation-fundamentals",
+            "therapeutic-exercise-principles",
+            "physiotherapy-modalities-safety",
+            "rehabilitation-planning-functional-assessment",
+            "mobility-ergonomics-assistive-devices",
+            "human-anatomy-physiology"
+          ],
           "localized": {
             "es": "Fisioterapia",
             "ru": "Физиотерапия",
@@ -1460,7 +1470,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Psychological Rehabilitation",
           "ar": "التأهيل النفسي",
           "order": 3,
-          "courseIds": [],
+          "courseIds": [
+            "psychological-rehabilitation-foundations",
+            "psychosocial-support-communication",
+            "stress-management-resilience",
+            "introduction-psychology",
+            "developmental-psychology",
+            "behavioral-psychology"
+          ],
           "localized": {
             "es": "Rehabilitación psicológica",
             "ru": "Психологическая реабилитация",
@@ -1476,7 +1493,10 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "courseIds": [
             "dermatology-skin-health",
             "cosmetic-makeup",
-            "cinematic-makeup"
+            "cinematic-makeup",
+            "skincare-cosmetic-ingredients",
+            "professional-beauty-hygiene-safety",
+            "hair-scalp-care-fundamentals"
           ],
           "localized": {
             "es": "Cuidado de la piel y belleza",
@@ -1491,7 +1511,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "الطب البديل",
           "order": 5,
           "courseIds": [
-            "alternative-medicine"
+            "alternative-medicine",
+            "complementary-health-evidence",
+            "herbal-products-safety",
+            "mind-body-wellbeing",
+            "nutrition-wellbeing-fundamentals",
+            "integrative-health-safety-ethics"
           ],
           "localized": {
             "es": "Medicina alternativa",
@@ -1505,7 +1530,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Energy Studies",
           "ar": "علوم الطاقة",
           "order": 6,
-          "courseIds": [],
+          "courseIds": [
+            "renewable-energy-fundamentals",
+            "energy-efficiency-management",
+            "energy-storage-technologies",
+            "solar-pv-system-design",
+            "electrical-power-systems",
+            "engineering-thermodynamics"
+          ],
           "localized": {
             "es": "Estudios energéticos",
             "ru": "Исследования энергии",
@@ -1519,7 +1551,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "معهد الحرف اليدوية",
           "order": 7,
           "courseIds": [
-            "fashion-design-craft-sustainability"
+            "fashion-design-craft-sustainability",
+            "ceramics-pottery-fundamentals",
+            "woodworking-handcraft-fundamentals",
+            "jewelry-accessory-handcraft",
+            "textile-weaving-embroidery",
+            "leathercraft-fundamentals"
           ],
           "localized": {
             "es": "Instituto de artesanía",
@@ -1533,7 +1570,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Theoretical Driving Fundamentals Institute",
           "ar": "معهد تعليم أساسيات السياقة النظرية",
           "order": 8,
-          "courseIds": [],
+          "courseIds": [
+            "road-signs-traffic-rules",
+            "defensive-driving-theory",
+            "vehicle-fundamentals-pretrip-checks",
+            "hazard-perception-road-safety",
+            "parking-maneuver-theory",
+            "road-emergency-response-theory"
+          ],
           "localized": {
             "es": "Instituto de formación teórica básica en conducción",
             "ru": "Институт теоретических основ вождения",
