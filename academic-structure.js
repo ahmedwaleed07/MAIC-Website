@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 55,
-  "sourceUpdatedAt": "2026-12-27T23:18:24.243Z",
-  "visibleCourseCount": 143,
-  "sourceRecords": 147,
+  "sourceRevision": 56,
+  "sourceUpdatedAt": "2026-12-28T00:08:09.175Z",
+  "visibleCourseCount": 167,
+  "sourceRecords": 171,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -254,7 +254,9 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "cybersecurity",
             "computer-network-engineering",
             "digital-forensics-incident-response",
-            "ai-governance-ethics"
+            "ai-governance-ethics",
+            "network-security-firewalls",
+            "soc-operations-siem"
           ],
           "localized": {
             "es": "Ciberseguridad",
@@ -268,7 +270,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Mathematics",
           "ar": "الرياضيات",
           "order": 5,
-          "courseIds": [],
+          "courseIds": [
+            "college-algebra",
+            "calculus",
+            "linear-algebra",
+            "probability-statistics",
+            "discrete-mathematics",
+            "numerical-analysis"
+          ],
           "localized": {
             "es": "Matemáticas",
             "ru": "Математика",
@@ -281,7 +290,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Life Sciences",
           "ar": "علوم الحياة",
           "order": 6,
-          "courseIds": [],
+          "courseIds": [
+            "biology-fundamentals",
+            "cell-molecular-biology",
+            "genetics",
+            "microbiology",
+            "human-anatomy-physiology",
+            "ecology-biodiversity"
+          ],
           "localized": {
             "es": "Ciencias de la vida",
             "ru": "Науки о жизни",
@@ -294,7 +310,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Chemistry",
           "ar": "الكيمياء",
           "order": 7,
-          "courseIds": [],
+          "courseIds": [
+            "general-chemistry",
+            "organic-chemistry",
+            "inorganic-chemistry",
+            "analytical-chemistry",
+            "physical-chemistry",
+            "environmental-chemistry"
+          ],
           "localized": {
             "es": "Química",
             "ru": "Химия",
@@ -307,7 +330,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Geology",
           "ar": "الجيولوجيا",
           "order": 8,
-          "courseIds": [],
+          "courseIds": [
+            "physical-geology",
+            "mineralogy-petrology",
+            "structural-geology",
+            "sedimentology-stratigraphy",
+            "hydrogeology",
+            "gis-geological-mapping"
+          ],
           "localized": {
             "es": "Geología",
             "ru": "Геология",
