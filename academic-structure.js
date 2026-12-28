@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 64,
-  "sourceUpdatedAt": "2026-12-28T07:01:07.850Z",
-  "visibleCourseCount": 328,
-  "sourceRecords": 332,
+  "sourceRevision": 65,
+  "sourceUpdatedAt": "2026-12-28T09:32:11.089Z",
+  "visibleCourseCount": 351,
+  "sourceRecords": 355,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -1603,7 +1603,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Sports Medicine",
           "ar": "الطب الرياضي",
           "order": 1,
-          "courseIds": [],
+          "courseIds": [
+            "exercise-physiology",
+            "sports-injury-prevention",
+            "sports-rehabilitation-fundamentals",
+            "sports-nutrition-fundamentals",
+            "sports-first-aid-emergency-awareness",
+            "human-anatomy-physiology"
+          ],
           "localized": {
             "es": "Medicina deportiva",
             "ru": "Спортивная медицина",
@@ -1616,7 +1623,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Football",
           "ar": "كرة القدم",
           "order": 2,
-          "courseIds": [],
+          "courseIds": [
+            "sports-coaching-fundamentals",
+            "sports-strength-conditioning",
+            "sports-performance-analysis",
+            "football-fundamentals",
+            "football-tactics-team-strategy",
+            "football-goalkeeping"
+          ],
           "localized": {
             "es": "Fútbol",
             "ru": "Футбол",
@@ -1629,7 +1643,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Basketball",
           "ar": "كرة السلة",
           "order": 3,
-          "courseIds": [],
+          "courseIds": [
+            "sports-coaching-fundamentals",
+            "sports-strength-conditioning",
+            "sports-performance-analysis",
+            "basketball-fundamentals",
+            "basketball-tactics-team-play",
+            "basketball-shooting-dribbling"
+          ],
           "localized": {
             "es": "Baloncesto",
             "ru": "Баскетбол",
@@ -1642,7 +1663,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Volleyball",
           "ar": "كرة الطائرة",
           "order": 4,
-          "courseIds": [],
+          "courseIds": [
+            "sports-coaching-fundamentals",
+            "sports-strength-conditioning",
+            "sports-performance-analysis",
+            "volleyball-fundamentals",
+            "volleyball-serving-reception-setting",
+            "volleyball-tactical-systems"
+          ],
           "localized": {
             "es": "Voleibol",
             "ru": "Волейбол",
@@ -1655,7 +1683,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Handball",
           "ar": "كرة اليد",
           "order": 5,
-          "courseIds": [],
+          "courseIds": [
+            "sports-coaching-fundamentals",
+            "sports-strength-conditioning",
+            "sports-performance-analysis",
+            "handball-fundamentals",
+            "handball-attack-defense",
+            "handball-goalkeeping"
+          ],
           "localized": {
             "es": "Balonmano",
             "ru": "Гандбол",
@@ -1668,7 +1703,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Individual Sports",
           "ar": "الألعاب الفردية",
           "order": 6,
-          "courseIds": [],
+          "courseIds": [
+            "sports-coaching-fundamentals",
+            "sports-strength-conditioning",
+            "sports-performance-analysis",
+            "track-field-fundamentals",
+            "swimming-technique-fundamentals",
+            "tennis-fundamentals"
+          ],
           "localized": {
             "es": "Deportes individuales",
             "ru": "Индивидуальные виды спорта",
