@@ -36,6 +36,21 @@ function pageTitle(id){if(id.startsWith('career'))return navLabel(id);if(id==='l
 function pageShell(title,desc,body){return `<section class="inner-scene page-pad"><div class="inner-copy"><h1 dir="auto">${escapeHTML(title)}</h1>${desc?`<p dir="auto">${escapeHTML(desc)}</p>`:''}</div>${body}</section>`}
 function action(id,key,cls='btn'){return `<button type="button" class="${cls}" data-nav="${escapeHTML(id)}">${escapeHTML(t(key))}${icon('chevron')}</button>`}
 const coursesWithPhotos = new Set([
+  "digital-evidence-preservation-chain-custody",
+  "file-system-forensics",
+  "mobile-device-forensics",
+  "network-forensics",
+  "digital-forensic-reporting-evidence-integrity",
+  "investigative-interviewing-ethics",
+  "incident-investigation-timeline-analysis",
+  "open-source-research-source-verification",
+  "human-rights-fundamentals",
+  "international-human-rights-instruments",
+  "human-rights-law-enforcement-due-process",
+  "human-rights-monitoring-reporting",
+  "security-guarding-fundamentals",
+  "access-control-visitor-management",
+  "security-incident-reporting-management",
   "b2b-sales-key-account-management",
   "search-engine-optimization-seo",
   "performance-marketing-digital-advertising-analytics",

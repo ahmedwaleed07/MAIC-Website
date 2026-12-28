@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 57,
-  "sourceUpdatedAt": "2026-12-28T00:42:57.777Z",
-  "visibleCourseCount": 170,
-  "sourceRecords": 174,
+  "sourceRevision": 58,
+  "sourceUpdatedAt": "2026-12-28T01:03:46.569Z",
+  "visibleCourseCount": 185,
+  "sourceRecords": 189,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -578,7 +578,9 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "cybersecurity",
             "computer-network-engineering",
             "digital-forensics-incident-response",
-            "ai-governance-ethics"
+            "ai-governance-ethics",
+            "network-security-firewalls",
+            "soc-operations-siem"
           ],
           "localized": {
             "es": "Ciberseguridad",
@@ -593,7 +595,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "الأدلة الجنائية الرقمية",
           "order": 2,
           "courseIds": [
-            "digital-forensics-incident-response"
+            "digital-forensics-incident-response",
+            "digital-evidence-preservation-chain-custody",
+            "file-system-forensics",
+            "mobile-device-forensics",
+            "network-forensics",
+            "digital-forensic-reporting-evidence-integrity"
           ],
           "localized": {
             "es": "Informática forense",
@@ -608,7 +615,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "التحقيقات",
           "order": 3,
           "courseIds": [
-            "digital-forensics-incident-response"
+            "digital-forensics-incident-response",
+            "digital-evidence-preservation-chain-custody",
+            "digital-forensic-reporting-evidence-integrity",
+            "investigative-interviewing-ethics",
+            "incident-investigation-timeline-analysis",
+            "open-source-research-source-verification"
           ],
           "localized": {
             "es": "Investigaciones",
@@ -623,7 +635,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "حقوق الإنسان",
           "order": 4,
           "courseIds": [
-            "public-law"
+            "public-law",
+            "international-law",
+            "human-rights-fundamentals",
+            "international-human-rights-instruments",
+            "human-rights-law-enforcement-due-process",
+            "human-rights-monitoring-reporting"
           ],
           "localized": {
             "es": "Derechos humanos",
@@ -637,7 +654,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Guarding",
           "ar": "الحراسات",
           "order": 5,
-          "courseIds": [],
+          "courseIds": [
+            "occupational-health-safety",
+            "crisis-management-business-continuity",
+            "negotiation-conflict-management",
+            "security-guarding-fundamentals",
+            "access-control-visitor-management",
+            "security-incident-reporting-management"
+          ],
           "localized": {
             "es": "Servicios de vigilancia",
             "ru": "Охранная деятельность",
