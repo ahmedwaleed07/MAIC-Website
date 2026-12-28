@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 61,
-  "sourceUpdatedAt": "2026-12-28T02:08:54.849Z",
-  "visibleCourseCount": 244,
-  "sourceRecords": 248,
+  "sourceRevision": 62,
+  "sourceUpdatedAt": "2026-12-28T02:40:53.233Z",
+  "visibleCourseCount": 266,
+  "sourceRecords": 270,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -1129,7 +1129,8 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "blueprint-to-brilliance-interior-design",
             "sketchup-interior-space-planning",
             "autocad-architecture-residential-planning",
-            "sketchup-landscape-garden-design"
+            "sketchup-landscape-garden-design",
+            "interior-lighting-materials-color"
           ],
           "localized": {
             "es": "Diseño de interiores",
@@ -1167,7 +1168,9 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "graphic-design-fundamentals",
             "sustainable-product-design-for-engineers",
             "fashion-design-craft-sustainability",
-            "video-game-character-design"
+            "video-game-character-design",
+            "drawing-painting-fundamentals",
+            "sculpture-mixed-media"
           ],
           "localized": {
             "es": "Bellas artes",
@@ -1184,7 +1187,10 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "courseIds": [
             "essentials-of-video-production",
             "video-editing-imovie-davinci-resolve",
-            "cinematic-makeup"
+            "cinematic-makeup",
+            "cinematography",
+            "screenwriting",
+            "film-directing"
           ],
           "localized": {
             "es": "Cine",
@@ -1202,7 +1208,9 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "essentials-of-video-production",
             "video-editing-imovie-davinci-resolve",
             "entertainment-and-broadcast-media",
-            "cinematic-makeup"
+            "cinematic-makeup",
+            "radio-television-presenting",
+            "television-studio-production-direction"
           ],
           "localized": {
             "es": "Televisión",
@@ -1217,7 +1225,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "التصوير",
           "order": 8,
           "courseIds": [
-            "professional-photography"
+            "professional-photography",
+            "photographic-composition",
+            "studio-lighting-photography",
+            "portrait-photography",
+            "product-commercial-photography",
+            "photo-editing-retouching"
           ],
           "localized": {
             "es": "Fotografía",
@@ -1232,7 +1245,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "الموسيقى",
           "order": 9,
           "courseIds": [
-            "music-production"
+            "music-production",
+            "music-theory-ear-training",
+            "music-performance-fundamentals",
+            "mixing-mastering",
+            "songwriting-composition",
+            "music-business-fundamentals"
           ],
           "localized": {
             "es": "Música",
@@ -1247,7 +1265,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "المسرح",
           "order": 10,
           "courseIds": [
-            "cinematic-makeup"
+            "cinematic-makeup",
+            "acting-stage-performance",
+            "theatre-directing",
+            "stage-design-lighting",
+            "playwriting",
+            "voice-movement-theatre"
           ],
           "localized": {
             "es": "Teatro",
