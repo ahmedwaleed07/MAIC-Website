@@ -1,10 +1,10 @@
 'use strict';
 // Approved organizational taxonomy. All memberships refer to existing live course IDs.
 window.MAIC_ACADEMIC_STRUCTURE = {
-  "sourceRevision": 59,
-  "sourceUpdatedAt": "2026-12-28T01:24:25.563Z",
-  "visibleCourseCount": 193,
-  "sourceRecords": 197,
+  "sourceRevision": 60,
+  "sourceUpdatedAt": "2026-12-28T01:57:01.396Z",
+  "visibleCourseCount": 239,
+  "sourceRecords": 243,
   "studentClub": {
     "en": "Digital Student Club",
     "ar": "النادي الطلابي الرقمي"
@@ -784,7 +784,9 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "business-english",
             "professional-communication-practice",
             "arabic-english-medical-translation",
-            "legal-translation"
+            "legal-translation",
+            "english-beginner-a1-a2",
+            "english-intermediate-b1-b2"
           ],
           "localized": {
             "es": "Inglés",
@@ -800,7 +802,11 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "order": 2,
           "courseIds": [
             "arabic-english-medical-translation",
-            "legal-translation"
+            "legal-translation",
+            "arabic-for-non-native-speakers",
+            "arabic-grammar-morphology",
+            "arabic-writing-editing",
+            "arabic-rhetoric-style"
           ],
           "localized": {
             "es": "Árabe",
@@ -814,7 +820,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "French Language",
           "ar": "اللغة الفرنسية",
           "order": 3,
-          "courseIds": [],
+          "courseIds": [
+            "french-a1",
+            "french-a2",
+            "french-b1",
+            "french-b2",
+            "french-c1",
+            "french-c2"
+          ],
           "localized": {
             "es": "Francés",
             "ru": "Французский язык",
@@ -827,7 +840,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Spanish Language",
           "ar": "اللغة الإسبانية",
           "order": 4,
-          "courseIds": [],
+          "courseIds": [
+            "spanish-a1",
+            "spanish-a2",
+            "spanish-b1",
+            "spanish-b2",
+            "spanish-c1",
+            "spanish-c2"
+          ],
           "localized": {
             "es": "Español",
             "ru": "Испанский язык",
@@ -840,7 +860,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Russian Language",
           "ar": "اللغة الروسية",
           "order": 5,
-          "courseIds": [],
+          "courseIds": [
+            "russian-a1",
+            "russian-a2",
+            "russian-b1",
+            "russian-b2",
+            "russian-c1",
+            "russian-c2"
+          ],
           "localized": {
             "es": "Ruso",
             "ru": "Русский язык",
@@ -853,7 +880,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Chinese Language",
           "ar": "اللغة الصينية",
           "order": 6,
-          "courseIds": [],
+          "courseIds": [
+            "chinese-beginner-1",
+            "chinese-beginner-2",
+            "chinese-intermediate-1",
+            "chinese-intermediate-2",
+            "chinese-advanced-1",
+            "chinese-advanced-2"
+          ],
           "localized": {
             "es": "Chino",
             "ru": "Китайский язык",
@@ -866,7 +900,14 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "en": "Turkish Language",
           "ar": "اللغة التركية",
           "order": 7,
-          "courseIds": [],
+          "courseIds": [
+            "turkish-a1",
+            "turkish-a2",
+            "turkish-b1",
+            "turkish-b2",
+            "turkish-c1",
+            "turkish-c2"
+          ],
           "localized": {
             "es": "Turco",
             "ru": "Турецкий язык",
@@ -880,7 +921,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "الترجمة القانونية",
           "order": 8,
           "courseIds": [
-            "legal-translation"
+            "legal-translation",
+            "comparative-legal-terminology",
+            "contract-agreement-translation",
+            "judicial-document-translation",
+            "legal-interpreting",
+            "legal-translation-quality-assurance"
           ],
           "localized": {
             "es": "Traducción jurídica",
@@ -895,7 +941,12 @@ window.MAIC_ACADEMIC_STRUCTURE = {
           "ar": "الترجمة العامة والطبية",
           "order": 9,
           "courseIds": [
-            "arabic-english-medical-translation"
+            "arabic-english-medical-translation",
+            "general-translation-fundamentals",
+            "medical-terminology-translators",
+            "medical-report-translation",
+            "consecutive-interpreting",
+            "translation-tools-quality-assurance"
           ],
           "localized": {
             "es": "Traducción general y médica",
