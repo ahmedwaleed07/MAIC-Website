@@ -36,6 +36,16 @@ function pageTitle(id){if(id.startsWith('career'))return navLabel(id);if(id==='l
 function pageShell(title,desc,body){return `<section class="inner-scene page-pad"><div class="inner-copy"><h1 dir="auto">${escapeHTML(title)}</h1>${desc?`<p dir="auto">${escapeHTML(desc)}</p>`:''}</div>${body}</section>`}
 function action(id,key,cls='btn'){return `<button type="button" class="${cls}" data-nav="${escapeHTML(id)}">${escapeHTML(t(key))}${icon('chevron')}</button>`}
 const coursesWithPhotos = new Set([
+  "civil-aircraft-engine-principles",
+  "civil-space-project-management",
+  "aviation-customer-service",
+  "airport-emergency-preparedness",
+  "aviation-accident-investigation-reporting-principles",
+  "aerial-survey-and-mapping",
+  "drone-data-privacy-and-ethics",
+  "air-traffic-control-fundamentals",
+  "aviation-meteorology",
+  "air-traffic-flow-management",
   "sports-coaching-fundamentals",
   "sports-strength-conditioning",
   "sports-performance-analysis",
