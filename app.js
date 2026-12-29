@@ -36,6 +36,10 @@ function pageTitle(id){if(id.startsWith('career'))return navLabel(id);if(id==='l
 function pageShell(title,desc,body){return `<section class="inner-scene page-pad"><div class="inner-copy"><h1 dir="auto">${escapeHTML(title)}</h1>${desc?`<p dir="auto">${escapeHTML(desc)}</p>`:''}</div>${body}</section>`}
 function action(id,key,cls='btn'){return `<button type="button" class="${cls}" data-nav="${escapeHTML(id)}">${escapeHTML(t(key))}${icon('chevron')}</button>`}
 const coursesWithPhotos = new Set([
+  "tourism-travel-fundamentals",
+  "travel-agency-management",
+  "tour-itinerary-planning",
+  "aviation-economics-sustainable-transport",
   "introduction-space-science",
   "civil-aviation-navigation-and-communication-principles",
   "airport-operations-management",
