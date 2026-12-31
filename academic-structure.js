@@ -394,8 +394,7 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "total-quality-management",
             "negotiation-conflict-management",
             "healthcare-hospital-administration",
-            "event-conference-management",
-            "mini-mba-executive-business-management"
+            "event-conference-management"
           ],
           "localized": {
             "es": "Administración de empresas y gestión de proyectos",
@@ -556,6 +555,26 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "tr": "Lojistik ve Satın Alma"
           },
           "kind": "department"
+        },
+        {
+          "id": "mini-mba",
+          "en": "Mini MBA",
+          "ar": "Mini MBA",
+          "order": 9,
+          "courseIds": [
+            "management-foundations",
+            "strategic-planning",
+            "human-resources",
+            "business-finance-accounting",
+            "digital-marketing",
+            "operations-strategy"
+          ],
+          "localized": {
+            "es": "Mini MBA",
+            "ru": "Mini MBA",
+            "tr": "Mini MBA"
+          },
+          "kind": "program"
         }
       ],
       "localized": {
