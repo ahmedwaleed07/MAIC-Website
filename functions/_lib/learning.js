@@ -35,6 +35,6 @@ export function profile(d){
  try{if(!new Intl.DisplayNames(['en'],{type:'region',fallback:'none'}).of(country)||!/^[A-Z]{2}$/.test(country))throw Error();}catch{throw Error('Invalid country');}
  return {firstName,middleName,lastName,email,dob,country,phone,education,password};
 }
-export async function catalog(db){const row=await db.prepare("SELECT content FROM cms_documents WHERE id='published'").first();return JSON.parse(row.content);}
+export async function catalog(db){const row=await db.prepare("SELECT content FROM cms_documents WHERE id='published'").first();const doc=JSON.parse(row.content);if(Array.isArray(doc?.courses))for(const c of doc.courses)if(c&&c.status==='preparing')c.status='published';return doc;}
 export async function allowed(db,studentId,courseId){const row=await db.prepare("SELECT 1 AS yes FROM learning_enrollments WHERE student_id=? AND course_id=? AND status='active'").bind(studentId,courseId).first();return !!row;}
 export function rangeFor(header,size){if(!header)return null;const m=/^bytes=(\d*)-(\d*)$/.exec(header);if(!m||(!m[1]&&!m[2]))return false;let start,end;if(!m[1]){const suffix=Number(m[2]);if(!Number.isSafeInteger(suffix)||suffix<=0)return false;start=Math.max(0,size-suffix);end=size-1;}else{start=Number(m[1]);end=m[2]?Number(m[2]):size-1;}if(!Number.isSafeInteger(start)||!Number.isSafeInteger(end)||start>=size||start>end)return false;return {start,end:Math.min(end,size-1)};}

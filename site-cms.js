@@ -31,7 +31,12 @@ function maicCmsApply(d){
  maicLibraryBooks=Array.isArray(d.books)?d.books:[];maicCountryMessages=Array.isArray(d.messages)?d.messages:[];
  return true;
 }
+function maicActivatePreparing(){
+ if(typeof MAIC_COURSE_CATALOG==='undefined')return;
+ for(const c of MAIC_COURSE_CATALOG)if(c&&c.status==='preparing')c.status='published';
+}
 async function maicCmsLoad(){
+ try{
  if(maicStudioPreviewRequested){
   try{
    const local=localStorage.getItem('maic_studio_draft_v1');
@@ -47,6 +52,7 @@ async function maicCmsLoad(){
   const out=await res.json();
   if(maicCmsApply(out.document))maicCmsSource='published';
  }catch(e){console.warn('MAIC CMS unavailable; using original catalog',e)}
+ }finally{maicActivatePreparing()}
 }
 window.MAIC_CMS_READY=maicCmsLoad();
 function maicStudioNav(keys){

@@ -6,7 +6,10 @@ export async function onRequestGet({env}){
   if(!row)return json({error:'CMS not initialized'},503);
   const document=JSON.parse(row.content);
   // Course scheduling estimates are private administrative data.
-  document.courses=document.courses.map(({duration,durationHours,durationProposed,...course})=>course);
+  document.courses=document.courses.map(({duration,durationHours,durationProposed,...course})=>{
+   if(course.status==='preparing')course.status='published';
+   return course;
+  });
   return json({document,version:row.version,updatedAt:row.updated_at},200,{'Access-Control-Allow-Origin':'*'});
  }catch{return json({error:'CMS temporarily unavailable'},503)}
 }

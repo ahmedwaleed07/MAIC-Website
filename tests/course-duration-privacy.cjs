@@ -15,7 +15,7 @@ const env={MAIC_DB:{prepare:()=>({first:async()=>row})}};
  vm.runInContext(fs.readFileSync('functions/api/content.js','utf8').replace(/^import.*\n/,'').replaceAll('export ',''),api);
  api.env=env; const response=await vm.runInContext('onRequestGet({env})',api);
  const result=await response.json();assert.equal(response.status,200);
- assert.equal(result.version,53);assert.deepEqual(result.document.courses[0],courses[0]);
+ assert.equal(result.version,53);assert.deepEqual(result.document.courses[0],{...courses[0],status:'published'});
  assert.equal(JSON.parse(row.content).courses[0].durationHours,123456);
  assert.equal(JSON.parse(row.content).courses[0].duration,'PRIVATE-DURATION-SENTINEL');
  const ui={Intl,URL,localStorage:{getItem:()=>null,setItem:()=>{}},MAIC_COURSE_CATALOG:[course]};vm.createContext(ui);
