@@ -395,8 +395,7 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "negotiation-conflict-management",
             "healthcare-hospital-administration",
             "event-conference-management",
-            "mini-mba-executive-business-management",
-            "pmp-exam-preparation"
+            "mini-mba-executive-business-management"
           ],
           "localized": {
             "es": "Administración de empresas y gestión de proyectos",
@@ -508,8 +507,7 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "time-workload-management",
             "professional-communication-practice",
             "workplace-team-collaboration",
-            "negotiation-conflict-management",
-            "chrp-hr-exam-preparation"
+            "negotiation-conflict-management"
           ],
           "localized": {
             "es": "Recursos humanos",
@@ -1439,9 +1437,7 @@ window.MAIC_ACADEMIC_STRUCTURE = {
             "healthcare-hospital-administration",
             "patient-safety-healthcare-quality",
             "health-records-information-management",
-            "healthcare-emergency-preparedness",
-            "workplace-safety-management-iosh-oriented",
-            "osha-workplace-safety-awareness"
+            "healthcare-emergency-preparedness"
           ],
           "localized": {
             "es": "Administración sanitaria y seguridad laboral",
