@@ -581,3 +581,6 @@
 
 /* Two proposed graduate programs: separate from enrollable course catalog. */
 .maic-program-section{max-width:1160px;margin:40px auto 0}.maic-program-section>h2{color:var(--cream,#f4ead5);font:normal clamp(24px,4vw,34px)/1.3 Georgia,serif;margin:0 0 20px}.maic-program-section .maic-program-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.maic-program-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-bottom:1px solid #c49f5955}.maic-program-status{color:#cfdae2;font-size:13px;line-height:1.65;padding-top:12px;border-top:1px solid #c49f5955;margin:0}.maic-program-details{color:var(--cream,#f4ead5)}.maic-program-details summary{cursor:pointer;color:var(--gold-lite,#dfbf84);font-weight:600}.maic-program-details ul{font-size:14px;line-height:1.7;padding-inline-start:1.4em}.maic-program-details li{margin:.35rem 0}[lang="ar"] .maic-program-section>h2{font-family:Amiri,"Noto Naskh Arabic",serif}@media(max-width:650px){.maic-program-section .maic-program-grid{grid-template-columns:1fr}.maic-program-section{margin-top:28px}}
+
+/* Approved Mini MBA executive course photograph. */
+.maic-course-photo-mini-mba-executive-business-management{background-image:url('./assets/course-mini-mba-executive-business-management.webp');background-size:cover;background-position:center}
