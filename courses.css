@@ -584,3 +584,5 @@
 
 /* Approved Mini MBA executive course photograph. */
 .maic-course-photo-mini-mba-executive-business-management{background-image:url('./assets/course-mini-mba-executive-business-management.webp');background-size:cover;background-position:center}
+
+.maic-program-section.maic-program-solo .maic-program-grid{grid-template-columns:minmax(0,820px)}.maic-program-section+.maic-program-section{margin-top:32px}.maic-program-card .btn+.btn-gold,.maic-program-card .btn-gold{margin-top:14px}

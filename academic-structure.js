@@ -359,6 +359,32 @@ window.MAIC_ACADEMIC_STRUCTURE = {
       "order": 3,
       "departments": [
         {
+          "id": "mba",
+          "en": "Master of Business Administration (MBA)",
+          "ar": "ماجستير إدارة الأعمال (MBA)",
+          "order": 1,
+          "courseIds": [],
+          "localized": {
+            "es": "Máster en Administración de Empresas (MBA)",
+            "ru": "Магистр делового администрирования (MBA)",
+            "tr": "İşletme Yüksek Lisansı (MBA)"
+          },
+          "kind": "program"
+        },
+        {
+          "id": "dba",
+          "en": "Doctor of Business Administration (DBA)",
+          "ar": "دكتوراه إدارة الأعمال (DBA)",
+          "order": 2,
+          "courseIds": [],
+          "localized": {
+            "es": "Doctorado en Administración de Empresas (DBA)",
+            "ru": "Доктор делового администрирования (DBA)",
+            "tr": "İşletme Doktorası (DBA)"
+          },
+          "kind": "program"
+        },
+        {
           "id": "management-projects",
           "en": "Business Administration and Project Management",
           "ar": "إدارة الأعمال وإدارة المشاريع",
