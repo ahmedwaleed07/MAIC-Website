@@ -5,6 +5,14 @@
 let maicStudioDraft=null;
 const maicStudioPreviewRequested=new URLSearchParams(location.search).get('cms-preview')==='1';
 let maicCmsSource='defaults';
+const maicOutlineKeys=['descriptionEn','descriptionAr','objectivesEn','objectivesAr','syllabusEn','syllabusAr','requirementsEn','requirementsAr'];
+const maicStaticCourseOutlines=new Map((typeof MAIC_COURSE_CATALOG==='undefined'?[]:MAIC_COURSE_CATALOG).map(c=>[c.id,Object.fromEntries(maicOutlineKeys.map(k=>[k,c[k]||'']))]));
+function maicFillBlankOutlines(courses){
+ for(const c of courses){
+  const base=maicStaticCourseOutlines.get(c.id);if(!base)continue;
+  for(const k of maicOutlineKeys)if(!String(c[k]||'').trim()&&String(base[k]||'').trim())c[k]=base[k];
+ }
+}
 const maicCmsSafe=(d)=>d&&Array.isArray(d.courses)&&Array.isArray(d.agents)&&Array.isArray(d.nav)&&
  d.courses.length<=500&&d.agents.length<=150&&d.nav.length<=120&&
  d.agents.some(a=>a.id==='unity-bridge'&&a.country==='US'&&a.active===true);
@@ -16,6 +24,7 @@ function maicCmsApply(d){
  const agents=d.agents.filter(a=>a&&/^[a-z0-9-]{2,80}$/.test(a.id)&&/^[A-Z]{2}$/.test(a.country)&&
   typeof a.website==='string'&&a.website.startsWith('https://')&&typeof a.email==='string');
  if(courses.length!==d.courses.length||agents.length!==d.agents.length)return false;
+ maicFillBlankOutlines(courses);
  MAIC_COURSE_CATALOG.splice(0,MAIC_COURSE_CATALOG.length,...courses);
  MAIC_ENROLLMENT_AGENTS.splice(0,MAIC_ENROLLMENT_AGENTS.length,...agents);
  maicStudioDraft={nav:d.nav};
