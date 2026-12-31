@@ -9456,12 +9456,12 @@ const MAIC_COURSE_CATALOG=[
     "ar": "Mini MBA – الإدارة التنفيذية للأعمال",
     "areaEn": "Business Administration and Management",
     "areaAr": "إدارة الأعمال والإدارة",
-    "descriptionEn": "An intensive executive development course covering the key management disciplines used in strategic decision-making and business leadership.",
-    "descriptionAr": "دورة مكثفة للتطوير التنفيذي تتناول التخصصات الإدارية الرئيسة في اتخاذ القرارات الاستراتيجية وقيادة الأعمال.",
+    "descriptionEn": "An executive development program combining six core MAIC business management courses into one integrated learning pathway.",
+    "descriptionAr": "برنامج متكامل للتطوير التنفيذي يجمع ست دورات أساسية من دورات الأكاديمية في إدارة الأعمال ضمن مسار تعليمي واحد.",
     "objectivesEn": "Analyze business performance and strategic choices.\nApply finance, marketing and operations principles to decisions.\nDesign an integrated executive improvement plan.",
     "objectivesAr": "تحليل أداء الأعمال والخيارات الاستراتيجية.\nتطبيق مبادئ التمويل والتسويق والعمليات على القرارات.\nتصميم خطة تطوير تنفيذية متكاملة.",
-    "syllabusEn": "Strategic management and competitive analysis\nManagerial finance and accounting\nMarketing and customer value\nOperations, innovation and digital transformation\nLeadership and organizational effectiveness\nApplied business case project",
-    "syllabusAr": "الإدارة الاستراتيجية والتحليل التنافسي\nالتمويل والمحاسبة الإدارية\nالتسويق وقيمة العملاء\nالعمليات والابتكار والتحول الرقمي\nالقيادة والفعالية المؤسسية\nمشروع تطبيقي لدراسة حالة",
+    "syllabusEn": "Management Foundations\nStrategic Planning & Execution\nHuman Resources Foundations\nBusiness Finance & Reporting\nMarketing Foundations\nOperations & Service Strategy",
+    "syllabusAr": "أساسيات الإدارة\nالتخطيط الاستراتيجي والتنفيذ\nأساسيات الموارد البشرية\nالتمويل والتقارير المالية للأعمال\nأساسيات التسويق\nاستراتيجية العمليات والخدمات",
     "requirementsEn": "Basic knowledge of business concepts is recommended. The program is intended for managers, professionals and entrepreneurs.",
     "requirementsAr": "يُنصح بالإلمام بالمفاهيم الأساسية للأعمال. يستهدف البرنامج المديرين والمهنيين ورواد الأعمال.",
     "level": "intermediate",
@@ -9475,7 +9475,15 @@ const MAIC_COURSE_CATALOG=[
     "imageSlot": "",
     "feeAmount": "",
     "feeCurrency": "USD",
-    "durationHours": null,
-    "durationProposed": false
+    "durationHours": 21,
+    "durationProposed": false,
+    "bundleCourseIds": [
+      "management-foundations",
+      "strategic-planning",
+      "human-resources",
+      "business-finance-accounting",
+      "digital-marketing",
+      "operations-strategy"
+    ]
   }
 ];
